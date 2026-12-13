@@ -22,38 +22,42 @@ Trình duyệt ──> Nginx (cổng 80/443)
 - Quyền ghi vào thư mục project (ví dụ `/www/wwwroot/Chanh`).
 - Máy chủ tải được image `postgres:16`, `python:3.12-slim` và gói Python từ PyPI.
 
-## 2. Chạy backend
+## 2. Tạo cấu hình production và chạy backend
+
+**Cấu hình production được tạo ngay trên máy chủ bằng một lệnh**, không lấy từ Supabase và không nằm trong repo:
 
 ```sh
-cd /www/wwwroot/Chanh
+cd /www/wwwroot/Chanh              # thư mục project trên máy chủ
 git pull                           # hoặc git clone https://github.com/cungchanhnguyen-dev/Quan-Li-CTV.git .
-
-cp .env.example .env
-nano .env                          # điền POSTGRES_PASSWORD (chuỗi ngẫu nhiên: openssl rand -hex 24) và PUBLIC_URL
-chmod 600 .env
-
-docker compose up -d --build
-docker compose logs -f backend     # chờ dòng "Backend thử nghiệm: http://0.0.0.0:54321", rồi Ctrl+C
+sh deploy/setup.sh https://ctv.cong-ty.vn        # địa chỉ người dùng sẽ gõ; chưa có tên miền thì http://IP[:CỔNG]
 ```
 
-Lần chạy đầu backend tự tạo toàn bộ bảng từ `supabase/migrations`. Kiểm tra:
+`deploy/setup.sh` làm ba việc (chạy lại bao nhiêu lần cũng được, dữ liệu không bị đụng tới):
 
-```sh
-curl -s http://127.0.0.1:54321/app/respond-config.js
-# phải ra: window.SSTUDIO_CONFIG = {"supabaseUrl": "", "supabaseAnonKey": "eyJ..."};
-```
+1. Ghi `.env`: mật khẩu PostgreSQL sinh ngẫu nhiên (đã có thì giữ nguyên) và `PUBLIC_URL`.
+2. Ghi `server-data/nginx-sstudio.conf`: cấu hình Nginx đã điền sẵn tên miền, cổng và đường dẫn `dist/web` của máy này.
+3. Chạy `docker compose up -d --build` rồi chờ backend trả lời ở `127.0.0.1:54321`. Lần đầu backend tự tạo toàn bộ
+   bảng từ `supabase/migrations`.
 
-`PUBLIC_URL` là địa chỉ người dùng gõ vào trình duyệt (ví dụ `https://ctv.cong-ty.vn` hoặc `http://10.0.0.5`), không có
-`/` ở cuối. Đổi `PUBLIC_URL` thì chạy lại `docker compose up -d`.
+Những chỗ ghi `127.0.0.1:54321` trong `dist/`, `build/` là cấu hình dự phòng của bản thử trên máy lập trình, **không
+cần sửa**: trên máy chủ, bản web lấy cấu hình thật từ backend tại `/app/respond-config.js` mỗi lần mở trang.
+
+Muốn làm tay thay cho kịch bản: chép `.env.example` thành `.env`, điền `POSTGRES_PASSWORD` (ví dụ
+`openssl rand -hex 24`) và `PUBLIC_URL`, rồi `docker compose up -d --build`.
 
 ## 3. Cấu hình Nginx
 
-Dùng `deploy/nginx-sstudio.conf` (đầu file có ghi cách dùng cho Nginx cài thường và cho aaPanel / BT Panel).
-Sửa `server_name` và đường dẫn `alias` nếu project không nằm ở `/www/wwwroot/Chanh`, rồi:
+Bước này cần quyền root. Chép file kịch bản vừa tạo vào thư mục cấu hình của Nginx rồi nạp lại:
 
 ```sh
+cp server-data/nginx-sstudio.conf /www/server/panel/vhost/nginx/sstudio.conf    # aaPanel / BT Panel
+# hoặc: cp server-data/nginx-sstudio.conf /etc/nginx/conf.d/sstudio.conf        # Nginx cài thường
 nginx -t && nginx -s reload
 ```
+
+Nginx phải đọc được thư mục `dist/web` (user chạy Nginx, thường là `www` hoặc `www-data`, cần quyền đọc và quyền đi
+qua các thư mục cha). Nếu tên miền này đã có site trong panel thì thay vì chép file, dán các khối `location` trong file
+vào cấu hình của site đó (đầu file `deploy/nginx-sstudio.conf` có ghi cách làm).
 
 Kiểm tra qua Nginx (thay địa chỉ của bạn):
 
@@ -67,7 +71,7 @@ curl -s -o /dev/null -w "%{http_code}\n" http://DIA-CHI/rest/v1/profiles   # 401
 Nếu dòng thứ ba ra địa chỉ `127.0.0.1` thì Nginx đang trả file tĩnh trong `dist/web`: khối
 `location = /app/respond-config.js` chưa có hiệu lực (thường do một khối `location ~ \.js$` có sẵn của panel).
 
-Mở ra Internet thì bật HTTPS cho site (panel hoặc certbot) và đặt `PUBLIC_URL=https://...`.
+Mở ra Internet thì bật HTTPS cho site (panel hoặc certbot) và chạy lại `sh deploy/setup.sh https://...`.
 
 ## 4. Đưa dữ liệu vào
 

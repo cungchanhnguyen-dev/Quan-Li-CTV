@@ -44,6 +44,7 @@ là kênh phát hành; xem phụ lục cuối file.
 | `dev/local-backend/` | Backend Python (PostgreSQL thật + lớp API giả lập Supabase): chạy thử trên máy, và chạy trên máy chủ riêng qua Docker |
 | `dev/local-backend/export_data.py` | Xuất toàn bộ dữ liệu trên máy ra một file .zip để đưa lên máy chủ |
 | `docker-compose.yml`, `dev/local-backend/Dockerfile`, `.env.example` | Chạy backend + PostgreSQL trên máy chủ riêng |
+| `deploy/setup.sh` | **Tạo cấu hình production trên máy chủ** (`.env` + cấu hình Nginx) rồi chạy Docker |
 | `deploy/nginx-sstudio.conf`, `deploy/restore.sh` | Cấu hình Nginx mẫu; kịch bản nạp file sao lưu trên máy chủ |
 | `DEPLOY.md` | **Hướng dẫn đưa lên máy chủ riêng** |
 | `tools/gen_icons.py` | Sinh `qml/components/Icons.qml` từ bộ icon Lucide |
@@ -60,6 +61,9 @@ là kênh phát hành; xem phụ lục cuối file.
 | Python 3.10 - 3.13 | Chỉ cần cho backend thử nghiệm cục bộ |
 
 ## 3. Cấu hình backend (Supabase)
+
+> Mục này chỉ dành cho lựa chọn dùng Supabase. Nếu đặt trên **máy chủ riêng** (Docker + Nginx) thì bỏ qua mục 3 và mục 4,
+> làm theo [DEPLOY.md](DEPLOY.md): không cần Supabase, không cần `config/app-config.json`, không cần build lại.
 
 1. Tạo project tại <https://supabase.com>.
 2. **SQL Editor** → dán và chạy lần lượt, mỗi file một lần, các file trong `supabase/migrations`:

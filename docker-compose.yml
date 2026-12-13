@@ -1,8 +1,7 @@
 # Chạy backend của Studio CTV trên máy chủ riêng: PostgreSQL + backend Python. Nginx (cài sẵn trên máy chủ) phục vụ
 # dist/web và chuyển các đường dẫn API tới cổng 54321 của backend - xem deploy/nginx-sstudio.conf và DEPLOY.md.
 #
-#   cp .env.example .env      # rồi điền POSTGRES_PASSWORD và PUBLIC_URL
-#   docker compose up -d --build
+#   sh deploy/setup.sh http://IP-HOAC-TEN-MIEN     # tự ghi .env + cấu hình Nginx rồi chạy "docker compose up -d --build"
 #
 # Dữ liệu nằm trong ./server-data (không đưa lên git): postgres = cơ sở dữ liệu, backend = ảnh tải lên + khóa ký JWT.
 services:
@@ -32,7 +31,7 @@ services:
       DATABASE_URL: postgresql://postgres@db:5432/sstudio
       PGPASSWORD: ${POSTGRES_PASSWORD}
       SSTUDIO_DATA: /data
-      SSTUDIO_PUBLIC_URL: ${PUBLIC_URL:?Chua dat PUBLIC_URL trong file .env}
+      SSTUDIO_PUBLIC_URL: ${PUBLIC_URL:-}
     volumes:
       - ./server-data/backend:/data
     ports:

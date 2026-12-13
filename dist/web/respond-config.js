@@ -1,1 +1,2 @@
+// Cau hinh DU PHONG cua ban thu tren may lap trinh. Tren may chu rieng, backend tu phat file nay tai /app/respond-config.js (xem DEPLOY.md); khong can sua.
 window.SSTUDIO_CONFIG = {"supabaseUrl":"http://127.0.0.1:54321","supabaseAnonKey":"eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJyb2xlIjogImFub24iLCAiaXNzIjogInNzdHVkaW8tbG9jYWwiLCAiZXhwIjogMjExMjQ5MDE4MH0.-EpTb8iSGqVBRblbIfaStERM1DaWzUUiU2DTO-flFBs"};

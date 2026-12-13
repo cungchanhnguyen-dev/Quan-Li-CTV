@@ -59,7 +59,7 @@ try {
     [IO.File]::WriteAllText($indexFile, [IO.File]::ReadAllText($indexFile).Replace("__BUILD__", $stamp))
     # Trang phan hoi loi moi (respond.html) la trang tinh rieng, khong tai ung dung: can cung dia chi may chu + anon key.
     $respondConfig = @{ supabaseUrl = [string]$settings.supabaseUrl; supabaseAnonKey = $key } | ConvertTo-Json -Compress
-    [IO.File]::WriteAllText((Join-Path $root "dist\web\respond-config.js"), "window.SSTUDIO_CONFIG = $respondConfig;`n")
+    [IO.File]::WriteAllText((Join-Path $root "dist\web\respond-config.js"), "// Cau hinh DU PHONG nhung luc build. Tren may chu rieng, backend tu phat file nay tai /app/respond-config.js (xem DEPLOY.md); khong can sua.`nwindow.SSTUDIO_CONFIG = $respondConfig;`n")
 }
 finally { Pop-Location }
 
