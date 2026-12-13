@@ -44,11 +44,21 @@
           document.querySelector('#spinner').style.display = 'none';
           document.querySelector('#status').textContent = message;
         };
+        // Địa chỉ máy chủ + anon key lấy từ respond-config.js lúc mở trang (máy chủ tự phát file này), nên cùng một bản
+        // build chạy được ở mọi máy chủ. Địa chỉ để trống = cùng địa chỉ với trang này. Thiếu file thì ứng dụng dùng
+        // cấu hình đã nhúng lúc build.
+        const config = window.SSTUDIO_CONFIG || {};
+        const environment = {};
+        if (config.supabaseAnonKey) {
+          environment.SSTUDIO_SUPABASE_URL = config.supabaseUrl || location.origin;
+          environment.SSTUDIO_SUPABASE_ANON_KEY = config.supabaseAnonKey;
+        }
         try {
           await qtLoad({
             // Gắn mã bản build vào tên file ứng dụng để trình duyệt không dùng lại bản cũ trong bộ nhớ đệm.
-            locateFile: name => name + '?v=20261209151436',
+            locateFile: name => name + '?v=20261213120601',
             qt: {
+              environment,
               onLoaded: () => { loading.style.display = 'none'; screen.style.display = 'block'; },
               onExit: () => stop('Ứng dụng đã dừng. Hãy tải lại trang để mở lại.'),
               entryFunction: window.sstudio_entry,
@@ -62,8 +72,9 @@
         }
       }
     </script>
-    <!-- build-web.ps1 thay 20261209151436 bằng thời điểm build. -->
-    <script src="SStudioCTV.js?v=20261209151436"></script>
-    <script src="qtloader.js?v=20261209151436"></script>
+    <!-- build-web.ps1 thay 20261213120601 bằng thời điểm build. -->
+    <script src="respond-config.js?v=20261213120601"></script>
+    <script src="SStudioCTV.js?v=20261213120601"></script>
+    <script src="qtloader.js?v=20261213120601"></script>
   </body>
 </html>

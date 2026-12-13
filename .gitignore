@@ -1,6 +1,11 @@
 # Cấu hình thật (URL + anon key của từng môi trường) - không commit
 /config/app-config.json
 
+# Máy chủ riêng (Docker): mật khẩu PostgreSQL, dữ liệu của máy chủ, file sao lưu do export_data.py ghi ra - không commit
+/.env
+/server-data/
+/backup/
+
 # Dữ liệu của backend thử nghiệm cục bộ
 /dev/local-backend/.data/
 /dev/local-backend/.venv/

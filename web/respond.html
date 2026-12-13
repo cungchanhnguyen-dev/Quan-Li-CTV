@@ -94,6 +94,8 @@
       const params = new URLSearchParams(location.search);
       const token = params.get('t') || '';
       const config = window.SSTUDIO_CONFIG || {};
+      // Địa chỉ để trống = máy chủ nằm cùng địa chỉ với trang này (bản tự đặt trên máy chủ riêng).
+      if (config.supabaseAnonKey && !config.supabaseUrl) config.supabaseUrl = location.origin;
 
       function show(id, visible) { $(id).hidden = !visible; }
       function setResult(kind, message) {

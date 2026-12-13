@@ -1,1 +1,1 @@
-window.SSTUDIO_CONFIG = {"supabaseUrl":"http://127.0.0.1:54321","supabaseAnonKey":"eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJyb2xlIjogImFub24iLCAiaXNzIjogInNzdHVkaW8tbG9jYWwiLCAiZXhwIjogMjExMjE2MjU4NX0.sHUv6R_zizwZADC09jc7DA5qa4NnIY2mE-23eqwALYQ"};
+window.SSTUDIO_CONFIG = {"supabaseUrl":"http://127.0.0.1:54321","supabaseAnonKey":"eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJyb2xlIjogImFub24iLCAiaXNzIjogInNzdHVkaW8tbG9jYWwiLCAiZXhwIjogMjExMjQ5MDE4MH0.-EpTb8iSGqVBRblbIfaStERM1DaWzUUiU2DTO-flFBs"};

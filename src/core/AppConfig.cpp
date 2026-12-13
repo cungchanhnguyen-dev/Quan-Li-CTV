@@ -13,6 +13,17 @@ bool AppConfig::isValid() const
 
 AppConfig AppConfig::load()
 {
+    // Bản web: index.html đọc respond-config.js cạnh nó rồi chuyển vào qua biến môi trường, nhờ vậy cùng một bản build
+    // chạy được ở máy chủ nào cũng được mà không phải build lại. Không có thì dùng cấu hình nhúng lúc build như cũ.
+    AppConfig runtime;
+    runtime.supabaseUrl = qEnvironmentVariable("SSTUDIO_SUPABASE_URL").trimmed();
+    while (runtime.supabaseUrl.endsWith(QLatin1Char('/')))
+        runtime.supabaseUrl.chop(1);
+    runtime.anonKey = qEnvironmentVariable("SSTUDIO_SUPABASE_ANON_KEY").trimmed();
+    runtime.source = QStringLiteral("respond-config.js");
+    if (runtime.isValid())
+        return runtime;
+
     QStringList candidates;
     const QString fromEnv = qEnvironmentVariable("SSTUDIO_CONFIG");
     if (!fromEnv.isEmpty())

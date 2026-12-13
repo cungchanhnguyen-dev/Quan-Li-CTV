@@ -1,174 +1,174 @@
 # ninja log v6
-55	167	8182485024664053	.qt/sstudio_res.txt	7a6b4db49500a4e
-2311	4308	8185066109111771	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	11bae47bbe5e6838
 6277	10103	8185066167830693	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp	e2bfa1e4289e598f
-628	935	8185069862973058	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	446c33ecdf728ad8
-218	613	8185069855965711	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/timestamp	1ee7470fe032203d
+2311	4308	8185066109111771	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	11bae47bbe5e6838
+442	671	8185070780442378	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	446c33ecdf728ad8
 8691	11666	8185066186783866	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.aotstats	576ec5bd0a08c49d
-55	167	8182485024664053	C:/8. QUAN LY CTV/build/wasm/.qt/sstudio_res.txt	7a6b4db49500a4e
+166	434	8185070775527687	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/timestamp	1ee7470fe032203d
+55	167	8182485024664053	.qt/sstudio_res.txt	7a6b4db49500a4e
 12909	33844	8185066199676144	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.o	a3a4c6dc25c027e0
-968	1411	8185069867631309	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	84d48cd2f0095330
-77	217	8185069855846884	.qt/sstudio_qml.txt	d73de48227a86a37
+55	167	8182485024664053	C:/8. QUAN LY CTV/build/wasm/.qt/sstudio_res.txt	7a6b4db49500a4e
 11859	30399	8185066189179890	CMakeFiles/sstudio.dir/sstudio_qmltyperegistrations.cpp.o	3ad5f7172aaffed9
-218	613	8185069855965711	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
+166	434	8185070775527687	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
 2342	5397	8185066120662911	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.aotstats	6112b68b912bd309
+968	1411	8185069867631309	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	84d48cd2f0095330
+55	166	8185070775412552	.qt/sstudio_qml.txt	d73de48227a86a37
+528	693	8185070779140212	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
 7270	10882	8185066178143750	.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.aotstats	ad2c6d245c73e0c4
-218	613	8185069855965711	sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
-750	966	8185069861283002	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
-3962	7268	8185066139799112	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	2a6325e4d3ab945c
-218	613	8185069855965711	sstudio_autogen/timestamp	1ee7470fe032203d
+166	434	8185070775527687	sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
 5041	8723	8185066154368913	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.aotstats	b670bfb89aba297a
 2378	4958	8185066116864286	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	e3e185083782f0
-77	217	8185069855846884	C:/8. QUAN LY CTV/build/wasm/.qt/sstudio_qml.txt	d73de48227a86a37
-750	966	8185069861283002	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
-615	749	8185069861159653	meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
-33385	53590	8185066404442015	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.o	c18a7a3412d819c
-2358	4393	8185066111868589	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	6dbb1fe74a42a0e3
+3962	7268	8185066139799112	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	2a6325e4d3ab945c
+166	434	8185070775527687	sstudio_autogen/timestamp	1ee7470fe032203d
+528	693	8185070779140212	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
+55	166	8185070775412552	C:/8. QUAN LY CTV/build/wasm/.qt/sstudio_qml.txt	d73de48227a86a37
 6214	10058	8185066165892043	.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp	9d18a1c5868307d4
 2378	4958	8185066116864286	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	e3e185083782f0
+33385	53590	8185066404442015	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.o	c18a7a3412d819c
+2358	4393	8185066111868589	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	6dbb1fe74a42a0e3
+435	527	8185070779024406	meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
 4447	7698	8185066144712112	.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.aotstats	a0a7247f4ba72ddd
-615	749	8185069861159653	meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
-615	749	8185069861159653	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
-615	749	8185069861159653	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
+435	527	8185070779024406	meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
+435	527	8185070779024406	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
+435	527	8185070779024406	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
 968	1411	8185069867631309	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	84d48cd2f0095330
 7414	11209	8185066180041392	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.aotstats	fa5d48768c48effb
 2718	5609	8185066123996113	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	6295002f0591f77a
 1315	1517	8185066085418270	.qt/rcc/qrc_qmake_SStudio.cpp	628fa37937206575
+53590	65146	8185066606497358	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.o	ceae06385c0cd617
+2342	5397	8185066120662911	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	6112b68b912bd309
 5399	8929	8185066155826905	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.aotstats	4444e3cc87253728
 9223	11763	8185066187853819	.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.aotstats	2c2224f2bb71313
 1315	1517	8185066085418270	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_qmake_SStudio.cpp	628fa37937206575
-53590	65146	8185066606497358	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.o	ceae06385c0cd617
-2342	5397	8185066120662911	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	6112b68b912bd309
 2053	2288	8182485045696952	.qt/rcc/qrc_sstudio_raw_qml_0_extra_qmldirs.cpp	69b403f5eb04d6
+2418	5163	8185066118055355	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	f396f55d745f73c1
 5852	9919	8185066165002141	.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp	c18fce5de4f32307
 2053	2288	8182485045696952	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0_extra_qmldirs.cpp	69b403f5eb04d6
 2396	5040	8185066116955608	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp	69124b403450fb4b
-2418	5163	8185066118055355	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	f396f55d745f73c1
+2358	4393	8185066111868589	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	6dbb1fe74a42a0e3
+6566	10604	8185066173583134	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	e675c0e8ab8c0627
+2311	4308	8185066109111771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	11bae47bbe5e6838
 6371	10092	8185066167440535	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp	f8b6c34cb93d75a1
 6566	10604	8185066173583134	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	e675c0e8ab8c0627
 1353	1593	8185066086178236	.qt/rcc/qrc_appconfig.cpp	57cbbc9dfe694f5f
-6566	10604	8185066173583134	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	e675c0e8ab8c0627
-2311	4308	8185066109111771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	11bae47bbe5e6838
-2358	4393	8185066111868589	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	6dbb1fe74a42a0e3
 1353	1593	8185066086178236	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_appconfig.cpp	57cbbc9dfe694f5f
-6566	10604	8185066173583134	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	e675c0e8ab8c0627
-4959	8147	8185066149426513	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	9117cdc860b2cc39
-1327	1622	8185066086318286	.rcc/qmlcache/sstudio_qmlcache_loader.cpp	6389cff827728852
+2418	5163	8185066118055355	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	f396f55d745f73c1
 5334	8813	8185066155956809	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.aotstats	d1969d77a8aea331
 5817	9617	8185066164301978	.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.aotstats	985479d368382255
 1854	2294	8185066091541300	C:/8. QUAN LY CTV/build/wasm/SStudio/sstudio.qmltypes	6322511bad52c4bd
-2418	5163	8185066118055355	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	f396f55d745f73c1
+6566	10604	8185066173583134	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	e675c0e8ab8c0627
+4959	8147	8185066149426513	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	9117cdc860b2cc39
+1327	1622	8185066086318286	.rcc/qmlcache/sstudio_qmlcache_loader.cpp	6389cff827728852
 1327	1622	8185066086318286	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qmlcache_loader.cpp	6389cff827728852
 3962	7268	8185066139799112	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp	2a6325e4d3ab945c
-628	935	8185069862973058	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	446c33ecdf728ad8
+442	671	8185070780442378	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	446c33ecdf728ad8
 2358	4393	8185066111868589	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	6dbb1fe74a42a0e3
-2482	5125	8185066119351869	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	dea2b8bb4957a25d
 4199	8389	8185066150564882	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp	bca9ce9498a07f50
-750	966	8185069861283002	meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
-750	966	8185069861283002	meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
+2482	5125	8185066119351869	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	dea2b8bb4957a25d
+528	693	8185070779140212	meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
 7568	11268	8185066180391342	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp	6711bd5c283328d9
+528	693	8185070779140212	meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
 2447	5333	8185066120074132	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	c88817aed54f24b9
-1854	2294	8185066091541300	sstudio_qmltyperegistrations.cpp	6322511bad52c4bd
 2595	5850	8185066125703854	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	16666f9b4f9d9da8
-2418	5163	8185066118055355	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	f396f55d745f73c1
-7568	11268	8185066180391342	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	6711bd5c283328d9
-8725	11585	8185066185970472	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	e36015bb55b72388
+1854	2294	8185066091541300	sstudio_qmltyperegistrations.cpp	6322511bad52c4bd
 13859	35425	8185066209177204	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.o	2f2dba8dfbe95a89
+8725	11585	8185066185970472	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	e36015bb55b72388
+7568	11268	8185066180391342	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	6711bd5c283328d9
+2418	5163	8185066118055355	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	f396f55d745f73c1
 1854	2294	8185066091541300	SStudio/sstudio.qmltypes	6322511bad52c4bd
 1854	2294	8185066091541300	C:/8. QUAN LY CTV/build/wasm/sstudio_qmltyperegistrations.cpp	6322511bad52c4bd
-2311	4308	8185066109111771	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	11bae47bbe5e6838
-3033	6246	8185066129311045	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	270eef19cc95dd75
-2785	6276	8185066129839334	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	e1f15b4409f8b502
 8691	11666	8185066186783866	.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.aotstats	576ec5bd0a08c49d
+2785	6276	8185066129839334	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	e1f15b4409f8b502
+3033	6246	8185066129311045	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	270eef19cc95dd75
+2311	4308	8185066109111771	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	11bae47bbe5e6838
 2311	4308	8185066109111771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	11bae47bbe5e6838
-2482	5125	8185066119351869	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	dea2b8bb4957a25d
-30017	50525	8185066370760197	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.o	8972a88aca308065
 35299	55759	8185066423579294	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.o	55aaadffb30b3d4b
+30017	50525	8185066370760197	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.o	8972a88aca308065
+2482	5125	8185066119351869	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	dea2b8bb4957a25d
 2342	5397	8185066120662911	.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	6112b68b912bd309
 2342	5397	8185066120662911	.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.aotstats	6112b68b912bd309
-2358	4393	8185066111868589	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	6dbb1fe74a42a0e3
-3218	6528	8185066133370517	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	cba22cfad5f71983
 6247	9222	8185066159343456	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.aotstats	684713f533cee6f5
+3218	6528	8185066133370517	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	cba22cfad5f71983
+2358	4393	8185066111868589	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	6dbb1fe74a42a0e3
 2482	5125	8185066119351869	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	dea2b8bb4957a25d
-2378	4958	8185066116864286	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	e3e185083782f0
 11895	15220	8185066189539147	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_qmake_SStudio.cpp.o	c65d654d8367a78e
-2378	4958	8185066116864286	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	e3e185083782f0
+2378	4958	8185066116864286	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	e3e185083782f0
 3401	6596	8185066133263072	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.aotstats	df1263626b167347
+2378	4958	8185066116864286	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	e3e185083782f0
 2396	5040	8185066116955608	.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp	69124b403450fb4b
 2396	5040	8185066116955608	.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	69124b403450fb4b
-2396	5040	8185066116955608	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	69124b403450fb4b
 7843	11311	8185066182469574	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp	66c42dfe6fba4f34
+2396	5040	8185066116955608	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	69124b403450fb4b
 2595	5850	8185066125703854	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp	16666f9b4f9d9da8
 2418	5163	8185066118055355	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	f396f55d745f73c1
-2447	5333	8185066120074132	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	c88817aed54f24b9
-6530	10122	8185066168151847	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	969802841ef642bf
 9223	11763	8185066187853819	.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp	2c2224f2bb71313
+6530	10122	8185066168151847	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	969802841ef642bf
+2447	5333	8185066120074132	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	c88817aed54f24b9
 2447	5333	8185066120074132	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	c88817aed54f24b9
-2447	5333	8185066120074132	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	c88817aed54f24b9
 7843	11311	8185066182469574	.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp	66c42dfe6fba4f34
-2482	5125	8185066119351869	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	dea2b8bb4957a25d
+2447	5333	8185066120074132	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	c88817aed54f24b9
 5610	10276	8185066169409004	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.aotstats	da86b184ebe85d2a
-2595	5850	8185066125703854	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	16666f9b4f9d9da8
-2718	5609	8185066123996113	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	6295002f0591f77a
+2482	5125	8185066119351869	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	dea2b8bb4957a25d
 3401	6596	8185066133263072	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.aotstats	df1263626b167347
+2718	5609	8185066123996113	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	6295002f0591f77a
+2595	5850	8185066125703854	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	16666f9b4f9d9da8
 2595	5850	8185066125703854	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp	16666f9b4f9d9da8
 2718	5609	8185066123996113	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp	6295002f0591f77a
 2718	5609	8185066123996113	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp	6295002f0591f77a
 3218	6528	8185066133370517	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	cba22cfad5f71983
-3218	6528	8185066133370517	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	cba22cfad5f71983
 29127	51083	8185066361855286	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.o	db48b971545bd90
+3218	6528	8185066133370517	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	cba22cfad5f71983
 3218	6528	8185066133370517	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	cba22cfad5f71983
 3332	6369	8185066130709302	.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp	2eb8acfd2ccd6e4a
 3332	6369	8185066130709302	.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.aotstats	2eb8acfd2ccd6e4a
 3332	6369	8185066130709302	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp	2eb8acfd2ccd6e4a
 3332	6369	8185066130709302	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.aotstats	2eb8acfd2ccd6e4a
-2295	5816	8185066124917035	.rcc/qmlcache/sstudio_qml/Main_qml.cpp	8f461023ef4520d3
 4447	7698	8185066144712112	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp	a0a7247f4ba72ddd
-2295	5816	8185066124917035	.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	8f461023ef4520d3
+2295	5816	8185066124917035	.rcc/qmlcache/sstudio_qml/Main_qml.cpp	8f461023ef4520d3
 33688	53409	8185066407477770	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.o	ba8af7cadcde4c1b
-2295	5816	8185066124917035	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Main_qml.cpp	8f461023ef4520d3
+2295	5816	8185066124917035	.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	8f461023ef4520d3
 51084	63769	8185066581429893	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.o	a00540446ebc075d
+2295	5816	8185066124917035	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Main_qml.cpp	8f461023ef4520d3
 2295	5816	8185066124917035	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	8f461023ef4520d3
-3098	6564	8185066133480577	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	ca62c50777315da5
-7414	11209	8185066180041392	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	fa5d48768c48effb
 2327	4446	8185066112457794	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.aotstats	34abafe4269e087
+7414	11209	8185066180041392	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	fa5d48768c48effb
+3098	6564	8185066133480577	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	ca62c50777315da5
 3098	6564	8185066133480577	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.aotstats	ca62c50777315da5
-3098	6564	8185066133480577	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	ca62c50777315da5
-3401	6596	8185066133263072	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	df1263626b167347
 7461	11287	8185066182199356	.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp	2d378d1765bb781f
+3401	6596	8185066133263072	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	df1263626b167347
+3098	6564	8185066133480577	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	ca62c50777315da5
 3098	6564	8185066133480577	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.aotstats	ca62c50777315da5
 3033	6246	8185066129311045	.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	270eef19cc95dd75
 3033	6246	8185066129311045	.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.aotstats	270eef19cc95dd75
 3033	6246	8185066129311045	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.aotstats	270eef19cc95dd75
 2785	6276	8185066129839334	.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	e1f15b4409f8b502
 2785	6276	8185066129839334	.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	e1f15b4409f8b502
-2785	6276	8185066129839334	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	e1f15b4409f8b502
-5041	8723	8185066154368913	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp	b670bfb89aba297a
 5852	9919	8185066165002141	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp	c18fce5de4f32307
+5041	8723	8185066154368913	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp	b670bfb89aba297a
+2785	6276	8185066129839334	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	e1f15b4409f8b502
 3401	6596	8185066133263072	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	df1263626b167347
 3504	7460	8185066142417007	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp	2b30f5a3ee35430f
-3504	7460	8185066142417007	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	2b30f5a3ee35430f
 5610	10276	8185066169409004	.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.aotstats	da86b184ebe85d2a
+3504	7460	8185066142417007	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	2b30f5a3ee35430f
 3504	7460	8185066142417007	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp	2b30f5a3ee35430f
 3504	7460	8185066142417007	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	2b30f5a3ee35430f
-3796	7413	8185066140358796	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	41fee660dfe5e2df
 6530	10122	8185066168151847	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	969802841ef642bf
+3796	7413	8185066140358796	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	41fee660dfe5e2df
 3796	7413	8185066140358796	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	41fee660dfe5e2df
 3796	7413	8185066140358796	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	41fee660dfe5e2df
 3796	7413	8185066140358796	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	41fee660dfe5e2df
-3888	7607	8185066144411725	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	f6dad8a19150325a
-6868	10831	8185066176775326	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	7a394baa85c58f32
 37523	55307	8185066445828099	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.o	aea48fd033d68630
+6868	10831	8185066176775326	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	7a394baa85c58f32
+3888	7607	8185066144411725	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	f6dad8a19150325a
 3888	7607	8185066144411725	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.aotstats	f6dad8a19150325a
-2945	6866	8185066134060576	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.aotstats	23ad237aacc82fd6
 3888	7607	8185066144411725	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	f6dad8a19150325a
+2945	6866	8185066134060576	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.aotstats	23ad237aacc82fd6
 3888	7607	8185066144411725	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.aotstats	f6dad8a19150325a
 3962	7268	8185066139799112	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp	2a6325e4d3ab945c
 3962	7268	8185066139799112	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	2a6325e4d3ab945c
 3691	7637	8185066142845030	.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	ab9674f0086b817
 3691	7637	8185066142845030	.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.aotstats	ab9674f0086b817
-3691	7637	8185066142845030	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	ab9674f0086b817
 1412	7684	8185069867901734	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.o	1fb64b65ac2bb0e9
+3691	7637	8185066142845030	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	ab9674f0086b817
 3691	7637	8185066142845030	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.aotstats	ab9674f0086b817
 4959	8147	8185066149426513	.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp	9117cdc860b2cc39
 4959	8147	8185066149426513	.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	9117cdc860b2cc39
@@ -176,23 +176,23 @@
 4394	7567	8185066142417007	.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp	f0b84e1155b037e2
 4394	7567	8185066142417007	.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.aotstats	f0b84e1155b037e2
 4394	7567	8185066142417007	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp	f0b84e1155b037e2
-59	8597	8185070772746726	build.ninja	efa774e12ee4fd55
 4394	7567	8185066142417007	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.aotstats	f0b84e1155b037e2
+59	8597	8188412948826649	build.ninja	efa774e12ee4fd55
 4310	7842	8185066146558356	.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	612ed21c95dbd06b
 4310	7842	8185066146558356	.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.aotstats	612ed21c95dbd06b
-4310	7842	8185066146558356	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	612ed21c95dbd06b
 8931	11759	8185066187803722	.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.aotstats	68a89e0e77a3cbbd
+4310	7842	8185066146558356	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	612ed21c95dbd06b
 4310	7842	8185066146558356	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.aotstats	612ed21c95dbd06b
 4199	8389	8185066150564882	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp	bca9ce9498a07f50
-4199	8389	8185066150564882	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	bca9ce9498a07f50
 7414	11209	8185066180041392	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.aotstats	fa5d48768c48effb
-4199	8389	8185066150564882	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	bca9ce9498a07f50
+4199	8389	8185066150564882	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	bca9ce9498a07f50
 12759	36743	8185066198179130	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.o	444f34c5d13c6ef6
+4199	8389	8185066150564882	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	bca9ce9498a07f50
 4447	7698	8185066144712112	.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp	a0a7247f4ba72ddd
 4447	7698	8185066144712112	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.aotstats	a0a7247f4ba72ddd
-6566	10604	8185066173583134	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	e675c0e8ab8c0627
-8817	11610	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	bd9bd2350c47e2c5
 12609	33384	8185066196677810	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.o	cb59b31d503eccbc
+8817	11610	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	bd9bd2350c47e2c5
+6566	10604	8185066173583134	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	e675c0e8ab8c0627
 5126	8324	8185066151074671	.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp	57ab6801478d0398
 5126	8324	8185066151074671	.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.aotstats	57ab6801478d0398
 5126	8324	8185066151074671	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp	57ab6801478d0398
@@ -203,72 +203,72 @@
 5817	9617	8185066164301978	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp	985479d368382255
 5817	9617	8185066164301978	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.aotstats	985479d368382255
 5164	8689	8185066154009173	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	cb1e07c32ee083e1
-5164	8689	8185066154009173	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	cb1e07c32ee083e1
-6277	10103	8185066167830693	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	e2bfa1e4289e598f
 50993	63755	8185066580521454	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.o	1b684153bfa26830
+6277	10103	8185066167830693	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	e2bfa1e4289e598f
+5164	8689	8185066154009173	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	cb1e07c32ee083e1
 5164	8689	8185066154009173	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	cb1e07c32ee083e1
 5164	8689	8185066154009173	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	cb1e07c32ee083e1
-6247	9222	8185066159343456	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	684713f533cee6f5
 7608	11297	8185066182519679	.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp	79677e4a6449f45
+6247	9222	8185066159343456	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	684713f533cee6f5
+694	1050	8185070784161639	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	cf054ef137d564cc
 6247	9222	8185066159343456	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.aotstats	684713f533cee6f5
-8149	11313	8185066182919282	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	cf054ef137d564cc
 6247	9222	8185066159343456	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	684713f533cee6f5
 6214	10058	8185066165892043	.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	9d18a1c5868307d4
 6214	10058	8185066165892043	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp	9d18a1c5868307d4
-6214	10058	8185066165892043	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	9d18a1c5868307d4
 7414	11209	8185066180041392	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	fa5d48768c48effb
+6214	10058	8185066165892043	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	9d18a1c5868307d4
 6277	10103	8185066167830693	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp	e2bfa1e4289e598f
 6277	10103	8185066167830693	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	e2bfa1e4289e598f
 5610	10276	8185066169409004	.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp	da86b184ebe85d2a
 5610	10276	8185066169409004	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp	da86b184ebe85d2a
 5852	9919	8185066165002141	.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	c18fce5de4f32307
-5852	9919	8185066165002141	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	c18fce5de4f32307
-12671	34979	8185066197297884	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.o	191ad75dc376de3a
-30399	50372	8185066374583753	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.o	20de018a8c5329f8
 7270	10882	8185066178143750	.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp	ad2c6d245c73e0c4
-6598	10811	8185066176274153	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	9600c3e6a3b541d9
-36321	54168	8185066433798629	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.o	9660c7ab55398d74
+30399	50372	8185066374583753	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.o	20de018a8c5329f8
+12671	34979	8185066197297884	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.o	191ad75dc376de3a
+5852	9919	8185066165002141	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	c18fce5de4f32307
 7638	11294	8185066182369474	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	6152f81f1661b1a8
-6598	10811	8185066176274153	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	9600c3e6a3b541d9
-35426	56917	8185066424854731	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.o	360dfb328bedfff4
+36321	54168	8185066433798629	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.o	9660c7ab55398d74
+6598	10811	8185066176274153	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	9600c3e6a3b541d9
 8326	11568	8185066185679594	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp	96ddf72df89a1dd3
-6598	10811	8185066176274153	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	9600c3e6a3b541d9
+35426	56917	8185066424854731	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.o	360dfb328bedfff4
+6598	10811	8185066176274153	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	9600c3e6a3b541d9
 52940	64978	8185066599988678	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.o	cddf21b9960076e8
+6598	10811	8185066176274153	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	9600c3e6a3b541d9
 6598	10811	8185066176274153	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	9600c3e6a3b541d9
-6371	10092	8185066167440535	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	f8b6c34cb93d75a1
 5334	8813	8185066155956809	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp	d1969d77a8aea331
+6371	10092	8185066167440535	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	f8b6c34cb93d75a1
 6371	10092	8185066167440535	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp	f8b6c34cb93d75a1
 6371	10092	8185066167440535	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	f8b6c34cb93d75a1
 7461	11287	8185066182199356	.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	2d378d1765bb781f
 7461	11287	8185066182199356	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp	2d378d1765bb781f
-7461	11287	8185066182199356	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	2d378d1765bb781f
 35903	54234	8185066429619148	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.o	54561c3579fb82a8
+7461	11287	8185066182199356	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	2d378d1765bb781f
 6530	10122	8185066168151847	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	969802841ef642bf
-6530	10122	8185066168151847	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	969802841ef642bf
-12463	31102	8185066195219811	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.o	e8b1d5fb51af0d1f
 50236	63697	8185066572942276	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.o	86300a788e0e260b
+12463	31102	8185066195219811	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.o	e8b1d5fb51af0d1f
+6530	10122	8185066168151847	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	969802841ef642bf
 7568	11268	8185066180391342	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp	6711bd5c283328d9
-7568	11268	8185066180391342	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	6711bd5c283328d9
-36744	59167	8185066438025872	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.o	ca5f7d87f43bb9ac
 54169	65684	8185066612282506	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.o	5bea44d3561d9c89
+36744	59167	8185066438025872	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.o	ca5f7d87f43bb9ac
+7568	11268	8185066180391342	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	6711bd5c283328d9
 8691	11666	8185066186783866	.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp	576ec5bd0a08c49d
 8691	11666	8185066186783866	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp	576ec5bd0a08c49d
 8931	11759	8185066187803722	.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	68a89e0e77a3cbbd
-8931	11759	8185066187803722	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	68a89e0e77a3cbbd
-31102	49610	8185066381616336	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.o	e58dedc9d4d24361
 6868	10831	8185066176775326	.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	7a394baa85c58f32
+31102	49610	8185066381616336	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.o	e58dedc9d4d24361
+8931	11759	8185066187803722	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	68a89e0e77a3cbbd
 8931	11759	8185066187803722	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.aotstats	68a89e0e77a3cbbd
-8817	11610	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	bd9bd2350c47e2c5
 32957	50235	8185066400157894	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.o	3661da19a1ca9695
+8817	11610	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	bd9bd2350c47e2c5
 8817	11610	8185066186115771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	bd9bd2350c47e2c5
-8817	11610	8185066186115771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	bd9bd2350c47e2c5
 5334	8813	8185066155956809	.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.aotstats	d1969d77a8aea331
+8817	11610	8185066186115771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	bd9bd2350c47e2c5
 8725	11585	8185066185970472	.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp	e36015bb55b72388
 8725	11585	8185066185970472	.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	e36015bb55b72388
 8725	11585	8185066185970472	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp	e36015bb55b72388
 8390	11625	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp	fe17c5a53686654e
-8390	11625	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	fe17c5a53686654e
 968	1411	8185069867631309	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.aotstats	84d48cd2f0095330
+8390	11625	8185066186115771	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	fe17c5a53686654e
 8390	11625	8185066186115771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp	fe17c5a53686654e
 8390	11625	8185066186115771	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	fe17c5a53686654e
 9223	11763	8185066187853819	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp	2c2224f2bb71313
@@ -277,23 +277,23 @@
 10349	24662	8182518792371378	CMakeFiles/sstudio.dir/src/core/AppConfig.cpp.o	68821bb6096081a
 12002	29126	8185066190610673	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.o	a8b0aa5ee0b1ffc
 12512	33687	8185066195710182	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.o	e090b602ded36ec7
-10433	26485	8182518793218899	CMakeFiles/sstudio.dir/src/models/RecordListModel.cpp.o	18055e586038f4a7
 50289	64204	8185066573480815	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.o	7ea457d6c929a10
+10433	26485	8182518793218899	CMakeFiles/sstudio.dir/src/models/RecordListModel.cpp.o	18055e586038f4a7
 12391	32956	8185066194501754	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.o	d586824ae2d123b4
-11932	30985	8185066189911274	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qmlcache_loader.cpp.o	20413c46080b7248
 54084	65819	8185066611434580	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.o	c714359b07d518b8
-9467	24500	8182583308174971	CMakeFiles/sstudio.dir/src/models/CtvFilterModel.cpp.o	6e034bdfd9dcc015
+11932	30985	8185066189911274	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qmlcache_loader.cpp.o	20413c46080b7248
 7270	10882	8185066178143750	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp	ad2c6d245c73e0c4
+9467	24500	8182583308174971	CMakeFiles/sstudio.dir/src/models/CtvFilterModel.cpp.o	6e034bdfd9dcc015
 11796	31473	8185066188549143	CMakeFiles/sstudio.dir/src/core/SupabaseClient.cpp.o	eb8551ed71b6edb5
-11764	31840	8185066188229144	CMakeFiles/sstudio.dir/sstudio_autogen/mocs_compilation.cpp.o	8b328545c3ae5afa
 35531	54904	8185066425894677	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.o	b302ad780be7dd6f
+11764	31840	8185066188229144	CMakeFiles/sstudio.dir/sstudio_autogen/mocs_compilation.cpp.o	8b328545c3ae5afa
 12278	33218	8185066193365636	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.o	c0db5402b5e8e207
 10328	27978	8182518792171059	CMakeFiles/sstudio.dir/src/main.cpp.o	4ebe5a377c3d9701
 12203	31736	8185066192625882	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.o	6917b8787c91b3fb
 11973	30016	8185066190329481	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/Main_qml.cpp.o	bde62d92fd5b189f
 13486	37301	8185066205448816	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.o	e0545c4866c66635
-12118	37522	8185066191767608	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.o	fc6c4428c9949a5b
 53410	65688	8185066604689117	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.o	e9e9e3e3bee4e16e
+12118	37522	8185066191767608	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.o	fc6c4428c9949a5b
 13784	35298	8185066208427191	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.o	3bdf516d11b6a2cd
 13218	35903	8185066202773658	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.o	4f0011b8dd9bf79d
 13617	35530	8185066206758771	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.o	9dbe900fac98ee63
@@ -302,8 +302,8 @@
 15221	36320	8185066222791824	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.o	479c450e01b3e324
 31474	50992	8185066385332672	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.o	fbfd27229d6a90e5
 30986	52939	8185066380448389	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.o	ed57e112a5f0b5c5
-31840	52744	8185066388998709	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.o	9de8bc65babb4f7
 50525	63260	8185066575846971	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp.o	b901632a691321d6
+31840	52744	8185066388998709	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.o	9de8bc65babb4f7
 34980	56662	8185066420386112	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.o	d15b2cef1a833812
 31737	54084	8185066387959268	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.o	af4bb05f62b39984
 33219	53245	8185066402786150	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.o	810dc1822d0657ce
@@ -312,15 +312,15 @@
 50310	54157	8182519191988041	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0_extra_qmldirs.cpp.o	b062651f1124a0b0
 54904	57675	8185066619631951	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_appconfig.cpp.o	7ea095c79fbdd150
 33921	56938	8185066409805032	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.o	d87dbeec38683eb9
-1429	6108	8185069868081754	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.o	2e7952300bf77a30
-5399	8929	8185066155826905	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	4444e3cc87253728
+1060	3075	8185070784461623	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.o	2e7952300bf77a30
 50372	63802	8185066574311689	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.o	8b50ed8a4e521fd
-53678	65141	8185066607367498	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.o	985b53c3e96c1335
+5399	8929	8185066155826905	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	4444e3cc87253728
 7608	11297	8185066182519679	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp.aotstats	79677e4a6449f45
+53678	65141	8185066607367498	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.o	985b53c3e96c1335
 53246	65699	8185066603053953	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.o	1b3cb98bb483144b
-65820	258426	8185066728781751	SStudioCTV.js	f03db4a55adbeff7
+3560	198740	8185070809469999	SStudioCTV.js	f03db4a55adbeff7
+1050	3560	8185070784361680	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.o	1af79a8e20dd8829
 5399	8929	8185066155826905	.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	4444e3cc87253728
-52745	64778	8185066598041284	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.o	1af79a8e20dd8829
 5399	8929	8185066155826905	.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.aotstats	4444e3cc87253728
 33845	52203	8185066409037202	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.o	cebfc1b3048335b2
 2945	6866	8185066134060576	.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp	23ad237aacc82fd6
@@ -343,38 +343,32 @@
 7608	11297	8185066182519679	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp	79677e4a6449f45
 7843	11311	8185066182469574	.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp.aotstats	66c42dfe6fba4f34
 7843	11311	8185066182469574	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp.aotstats	66c42dfe6fba4f34
-8149	11313	8185066182919282	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	cf054ef137d564cc
-8149	11313	8185066182919282	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	cf054ef137d564cc
+694	1050	8185070784161639	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	cf054ef137d564cc
 12062	30667	8185066191207725	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.o	c63ab733bc57a244
-8149	11313	8185066182919282	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	cf054ef137d564cc
+694	1050	8185070784161639	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	cf054ef137d564cc
+694	1050	8185070784161639	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	cf054ef137d564cc
 7699	11466	8185066184631731	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	c5944927b5313848
 7699	11466	8185066184631731	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	c5944927b5313848
 7699	11466	8185066184631731	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	c5944927b5313848
 7699	11466	8185066184631731	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	c5944927b5313848
-8326	11568	8185066185679594	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	96ddf72df89a1dd3
 8326	11568	8185066185679594	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp	96ddf72df89a1dd3
+8326	11568	8185066185679594	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	96ddf72df89a1dd3
 8326	11568	8185066185679594	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	96ddf72df89a1dd3
 52203	64820	8185066592618055	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp.o	ac967d185eb4f959
-55	166	8185070775412552	.qt/sstudio_qml.txt	d73de48227a86a37
-55	166	8185070775412552	C:/8. QUAN LY CTV/build/wasm/.qt/sstudio_qml.txt	d73de48227a86a37
-166	434	8185070775527687	sstudio_autogen/timestamp	1ee7470fe032203d
-166	434	8185070775527687	sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
-166	434	8185070775527687	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/timestamp	1ee7470fe032203d
-166	434	8185070775527687	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
-435	527	8185070779024406	meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
-435	527	8185070779024406	meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
-435	527	8185070779024406	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
-435	527	8185070779024406	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
-442	671	8185070780442378	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	446c33ecdf728ad8
-442	671	8185070780442378	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	446c33ecdf728ad8
-528	693	8185070779140212	meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
-528	693	8185070779140212	meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
-528	693	8185070779140212	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
-528	693	8185070779140212	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
-694	1050	8185070784161639	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	cf054ef137d564cc
-694	1050	8185070784161639	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	cf054ef137d564cc
-694	1050	8185070784161639	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	cf054ef137d564cc
-694	1050	8185070784161639	C:/8. QUAN LY CTV/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	cf054ef137d564cc
-1060	3075	8185070784461623	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.o	2e7952300bf77a30
-1050	3560	8185070784361680	CMakeFiles/sstudio.dir/build/wasm/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.o	1af79a8e20dd8829
-3560	198740	8185070809469999	SStudioCTV.js	f03db4a55adbeff7
+65	425	8188412950702383	sstudio_autogen/timestamp	1ee7470fe032203d
+65	425	8188412950702383	sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
+65	425	8188412950702383	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/timestamp	1ee7470fe032203d
+65	425	8188412950702383	C:/8. QUAN LY CTV/build/wasm/sstudio_autogen/mocs_compilation.cpp	1ee7470fe032203d
+436	931	8188412959239530	.qt/rcc/qrc_appconfig.cpp	57cbbc9dfe694f5f
+436	931	8188412959239530	C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qrc_appconfig.cpp	57cbbc9dfe694f5f
+427	1016	8188412960090161	meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
+427	1016	8188412960090161	meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
+427	1016	8188412960090161	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt	25ddd202d5eb5b8b
+427	1016	8188412960090161	C:/8. QUAN LY CTV/build/wasm/meta_types/sstudio_json_file_list.txt.timestamp	25ddd202d5eb5b8b
+1017	1217	8188412960220162	meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
+1017	1217	8188412960220162	meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
+1017	1217	8188412960220162	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json.gen	f858f45a1a9a19f0
+1017	1217	8188412960220162	C:/8. QUAN LY CTV/build/wasm/meta_types/qt6sstudio_release_metatypes.json	f858f45a1a9a19f0
+1242	2834	8188412962471404	CMakeFiles/sstudio.dir/build/wasm/.qt/rcc/qrc_appconfig.cpp.o	7ea095c79fbdd150
+1219	5240	8188412962241402	CMakeFiles/sstudio.dir/src/core/AppConfig.cpp.o	68821bb6096081a
+5240	266324	8188413002452785	SStudioCTV.js	6542e0bc08df246f

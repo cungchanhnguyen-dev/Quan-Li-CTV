@@ -1,0 +1,5 @@
+# Image backend chỉ cần mã Python, các file SQL bổ trợ và migration. Mọi thứ khác (bản build, dữ liệu, file Excel) ở ngoài.
+*
+!dev/local-backend/server.py
+!dev/local-backend/*.sql
+!supabase/migrations/

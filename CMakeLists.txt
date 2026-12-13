@@ -30,6 +30,8 @@ set_source_files_properties(qml/Theme.qml qml/Equipment.qml qml/components/Icons
 # bản Windows gọi thẳng hộp chọn file của Windows. (Không dùng QtQuick.Dialogs: nó làm bản web nặng thêm ~4,5 MB.)
 if(EMSCRIPTEN)
     target_link_libraries(sstudio PRIVATE Qt6::GuiPrivate)
+    # index.html chuyển địa chỉ máy chủ + anon key vào ứng dụng qua biến môi trường (xem AppConfig.cpp).
+    set_target_properties(sstudio PROPERTIES QT_WASM_EXTRA_EXPORTED_METHODS "ENV")
 elseif(WIN32)
     target_link_libraries(sstudio PRIVATE comdlg32)
 endif()

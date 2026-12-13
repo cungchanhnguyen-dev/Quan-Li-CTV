@@ -1,4 +1,4 @@
-"""Backend thử nghiệm cục bộ cho S Studio CTV - KHÔNG dùng cho production.
+"""Backend Python của S Studio CTV: bản thử trên máy, và bản tự đặt trên máy chủ riêng bằng Docker (xem DEPLOY.md).
 
 Chạy PostgreSQL thật (nhúng qua pip) với đúng file supabase/migrations/*.sql, rồi mô phỏng
 phần API Supabase mà ứng dụng dùng:
@@ -15,6 +15,11 @@ Dùng:
     python server.py                 # chạy ở http://127.0.0.1:54321
     python server.py --seed-demo     # tạo tài khoản + dữ liệu DEMO rồi chạy
     python server.py --reset         # xóa sạch dữ liệu cục bộ trước khi chạy
+
+Trên máy chủ (docker-compose.yml) đặt thêm biến môi trường:
+    DATABASE_URL        dùng PostgreSQL riêng thay cho PostgreSQL nhúng
+    SSTUDIO_DATA        thư mục lưu ảnh tải lên, khóa ký JWT, hộp thư thử (mặc định: .data cạnh file này)
+    SSTUDIO_PUBLIC_URL  địa chỉ người dùng mở trang, ví dụ https://ctv.cong-ty.vn (dùng cho liên kết trong thư mời)
 """
 import argparse
 import base64
@@ -23,6 +28,7 @@ import hmac
 import html
 import json
 import mimetypes
+import os
 import pathlib
 import functools
 import secrets
@@ -39,7 +45,7 @@ from psycopg.rows import dict_row
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-DATA = HERE / ".data"
+DATA = pathlib.Path(os.environ.get("SSTUDIO_DATA") or HERE / ".data")
 TABLES = {"profiles", "events", "invitations", "notifications", "ctv_details", "invitation_emails",
           "assets", "equipment_events", "equipment_reservations", "equipment_moves", "equipment_checks"}
 # Các hàm public.* gọi được qua /rest/v1/rpc/ (app, trang phản hồi lời mời, dịch vụ gửi thư).
@@ -575,20 +581,34 @@ def main():
     parser.add_argument("--reset", action="store_true", help="xóa toàn bộ dữ liệu cục bộ trước khi chạy")
     parser.add_argument("--seed-demo", action="store_true", help="tạo tài khoản và dữ liệu DEMO")
     parser.add_argument("--token-ttl", type=int, default=3600, help="thời hạn access token (giây)")
+    parser.add_argument("--public-url", default=os.environ.get("SSTUDIO_PUBLIC_URL", ""),
+                        help="địa chỉ người dùng mở trang khi chạy sau Nginx, ví dụ https://ctv.cong-ty.vn")
     args = parser.parse_args()
 
-    import pixeltable_pgserver as pgserver  # import muộn để --help chạy được khi chưa cài
-
-    DATA.mkdir(exist_ok=True)
+    DATA.mkdir(parents=True, exist_ok=True)
 
     secret_file = DATA / "jwt-secret.txt"
     if not secret_file.exists():
         secret_file.write_text(secrets.token_urlsafe(32))
     secret = secret_file.read_text().strip()
 
-    print("Khởi động PostgreSQL cục bộ...")
-    server = pgserver.get_server(DATA / "pgdata")
-    conn = psycopg.connect(server.get_uri(), autocommit=True)
+    database_url = os.environ.get("DATABASE_URL", "")
+    if database_url:
+        print("Kết nối PostgreSQL theo DATABASE_URL...")
+        for attempt in range(30):  # khi máy chủ vừa khởi động lại, PostgreSQL có thể lên chậm hơn backend
+            try:
+                conn = psycopg.connect(database_url, autocommit=True)
+                break
+            except psycopg.OperationalError as error:
+                if attempt == 29:
+                    raise SystemExit(f"Không kết nối được PostgreSQL: {error}")
+                time.sleep(2)
+    else:
+        import pixeltable_pgserver as pgserver  # import muộn để --help chạy được khi chưa cài
+
+        print("Khởi động PostgreSQL cục bộ...")
+        server = pgserver.get_server(DATA / "pgdata")
+        conn = psycopg.connect(server.get_uri(), autocommit=True)
     if args.reset:
         # Xóa bằng SQL (không xóa thư mục dữ liệu) để chạy được cả khi PostgreSQL cục bộ còn đang mở.
         print("  xóa toàn bộ dữ liệu cục bộ")
@@ -605,7 +625,8 @@ def main():
     anon_key = jwt_encode({"role": "anon", "iss": "sstudio-local", "exp": int(time.time()) + 10 * 365 * 86400}, secret)
     config = DATA / "app-config.json"
     public_host = "127.0.0.1" if args.host in ("127.0.0.1", "0.0.0.0") else args.host
-    config.write_text(json.dumps({"supabaseUrl": f"http://{public_host}:{args.port}", "supabaseAnonKey": anon_key}, indent=4))
+    public_url = args.public_url.rstrip("/") or f"http://{public_host}:{args.port}"
+    config.write_text(json.dumps({"supabaseUrl": public_url, "supabaseAnonKey": anon_key}, indent=4))
     # Khóa service_role CỤC BỘ cho công cụ quản trị (nhập dữ liệu). Chỉ nằm trong .data, không bao giờ đưa vào app.
     service_key = jwt_encode({"role": "service_role", "iss": "sstudio-local", "exp": int(time.time()) + 365 * 86400}, secret)
     (DATA / "service-role-key.txt").write_text(service_key)
@@ -613,6 +634,10 @@ def main():
     @web.middleware
     async def cors(request, handler):
         """Cho phép bản web (WebAssembly) mở từ địa chỉ khác gọi API, như Supabase thật."""
+        if conn.broken:
+            # Mất kết nối PostgreSQL (ví dụ container db vừa khởi động lại): thoát để Docker chạy lại backend và nối lại.
+            print("Mất kết nối PostgreSQL, backend dừng để được khởi động lại.")
+            os._exit(1)
         if request.method == "OPTIONS":
             response = web.Response(status=204)
         else:
@@ -639,7 +664,14 @@ def main():
     app.router.add_post("/rest/v1/rpc/{function}", backend.rpc)
     app.router.add_route("*", "/rest/v1/{table}", backend.rest)
     # Liên kết trong thư mời trỏ tới trang phản hồi của bản web (web/respond.html, do build-web.ps1 chép vào dist/web).
-    backend.respond_url = f"http://{public_host}:{args.port}/app/respond.html"
+    backend.respond_url = f"{public_url}/app/respond.html"
+
+    async def runtime_config(request):
+        """Cấu hình bản web đọc lúc mở trang. Địa chỉ để trống = cùng địa chỉ với trang, nên một bản build chạy ở mọi máy chủ."""
+        return web.Response(content_type="text/javascript", charset="utf-8", text="window.SSTUDIO_CONFIG = "
+                            + json.dumps({"supabaseUrl": "", "supabaseAnonKey": anon_key}) + ";\n")
+
+    app.router.add_get("/app/respond-config.js", runtime_config)  # đăng ký trước thư mục tĩnh /app/ bên dưới
     app.router.add_post("/functions/v1/send-invitation-emails", backend.send_invitation_emails)
     app.router.add_get("/outbox", backend.outbox_list)
     app.router.add_get("/outbox/{name}", backend.outbox_mail)
@@ -663,7 +695,7 @@ def main():
         for old_path in ("/", "/app", "/app/", "/app/SStudioCTV.html"):  # kể cả địa chỉ của các bản trước
             app.router.add_get(old_path, open_app)
         app.router.add_static("/app/", web_build)
-        print(f"Bản web:            http://{public_host}:{args.port}/app/index.html")
+        print(f"Bản web:            {public_url}/app/index.html")
     print(f"Cấu hình cho app:   {config}")
     print("  PowerShell:  $env:SSTUDIO_CONFIG = '" + str(config) + "'")
     web.run_app(app, host=args.host, port=args.port, print=None)

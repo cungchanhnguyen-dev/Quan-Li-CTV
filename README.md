@@ -5,7 +5,8 @@
 
 - **Quản lý** (mở trên máy tính): quản lý CTV, tạo giải, chọn người, gửi lời mời, theo dõi phản hồi, phân quyền tài khoản.
 - **CTV** (mở trên điện thoại): nhận lời mời, xem chi tiết, bấm **Đồng ý** / **Từ chối**.
-- Ứng dụng tự chọn giao diện theo vai trò của tài khoản đăng nhập. Backend là PostgreSQL trên Supabase.
+- Ứng dụng tự chọn giao diện theo vai trò của tài khoản đăng nhập. Backend là PostgreSQL: trên Supabase (mục 3), hoặc
+  **tự đặt trên máy chủ riêng bằng Docker + Nginx** - xem [DEPLOY.md](DEPLOY.md).
 
 Luồng chính: quản lý tạo giải → chọn CTV và vị trí → gửi lời mời → CTV phản hồi trên điện thoại →
 dashboard của quản lý cập nhật ngay (Realtime). Mọi con số trên màn hình đều đếm từ dữ liệu trong cơ sở dữ liệu.
@@ -40,7 +41,11 @@ là kênh phát hành; xem phụ lục cuối file.
 | `web/respond.html` | Trang phản hồi lời mời mà CTV mở từ thư (trang tĩnh, không cần đăng nhập, không tải ứng dụng) |
 | `supabase/seed_demo.sql` | **Dữ liệu DEMO** (không chạy trên production) |
 | `config/app-config.example.json` | File cấu hình mẫu, không chứa secret |
-| `dev/local-backend/` | Backend thử nghiệm chạy trên máy (PostgreSQL thật + lớp API giả lập Supabase) |
+| `dev/local-backend/` | Backend Python (PostgreSQL thật + lớp API giả lập Supabase): chạy thử trên máy, và chạy trên máy chủ riêng qua Docker |
+| `dev/local-backend/export_data.py` | Xuất toàn bộ dữ liệu trên máy ra một file .zip để đưa lên máy chủ |
+| `docker-compose.yml`, `dev/local-backend/Dockerfile`, `.env.example` | Chạy backend + PostgreSQL trên máy chủ riêng |
+| `deploy/nginx-sstudio.conf`, `deploy/restore.sh` | Cấu hình Nginx mẫu; kịch bản nạp file sao lưu trên máy chủ |
+| `DEPLOY.md` | **Hướng dẫn đưa lên máy chủ riêng** |
 | `tools/gen_icons.py` | Sinh `qml/components/Icons.qml` từ bộ icon Lucide |
 | `tools/import_ctv_excel.py` | Nhập hồ sơ CTV từ file Excel "thông tin đối tác" (mỗi sheet một người) |
 | `android/` | `AndroidManifest.xml` của bản Android (không còn dùng) |
@@ -83,9 +88,11 @@ là kênh phát hành; xem phụ lục cuối file.
    }
    ```
 
-Cấu hình này được **nhúng vào bản web lúc build**, nên phải có `config/app-config.json` trước khi chạy `build-web.ps1`,
-và đổi backend thì phải build lại. Bản web là công khai: ai mở trang cũng đọc được khóa nhúng bên trong, vì vậy chỉ được
-dùng khóa *anon*. `build-web.ps1` từ chối build nếu thấy khóa `service_role` / secret.
+Cấu hình này được **nhúng vào bản web lúc build** và ghi ra `dist\web\respond-config.js`, nên phải có
+`config/app-config.json` trước khi chạy `build-web.ps1`. Lúc mở trang, bản web đọc `respond-config.js` nằm cạnh nó trước
+(địa chỉ để trống = cùng địa chỉ với trang), không có mới dùng cấu hình nhúng; vì vậy đổi backend chỉ cần sửa file đó,
+không phải build lại. Trên máy chủ riêng, backend tự phát file này (xem DEPLOY.md). Bản web là công khai: ai mở trang cũng
+đọc được khóa bên trong, vì vậy chỉ được dùng khóa *anon*. `build-web.ps1` từ chối build nếu thấy khóa `service_role` / secret.
 
 ### Đăng ký, phân quyền, đổi mật khẩu
 
@@ -307,7 +314,7 @@ Hạn chế đã biết của Qt trên trình duyệt:
 Dùng để chạy thử và kiểm thử. Đây là PostgreSQL thật chạy đúng file migration, kèm một lớp Python giả lập
 phần API Supabase mà app dùng (Auth, REST, Realtime, Storage). RLS và trigger do PostgreSQL thực thi thật;
 ảnh tải lên được lưu trong `dev\local-backend\.data\storage`.
-**Không dùng cho production.**
+Cùng backend này chạy được trên máy chủ riêng bằng Docker; cách làm và các giới hạn của nó nằm trong [DEPLOY.md](DEPLOY.md).
 
 ```powershell
 cd dev\local-backend
