@@ -1,0 +1,14 @@
+-I
+C:/8. QUAN LY CTV/build/wasm
+-I
+C:/Qt/6.8.3/wasm_singlethread/qml
+--resource
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qmake_SStudio.qrc
+--resource
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/sstudio_raw_qml_0.qrc
+--resource
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/sstudio_raw_qml_0_extra_qmldirs.qrc
+--resource
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/appconfig.qrc
+--module
+SStudio

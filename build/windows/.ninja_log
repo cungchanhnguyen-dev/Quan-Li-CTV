@@ -1,0 +1,737 @@
+# ninja log v6
+55	190	8182484113925043	.qt/sstudio_res.txt	a1910541990d3fb2
+77	2288	8184987513108007	.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+55	190	8182484113925043	C:/8. QUAN LY CTV/build/windows/.qt/sstudio_res.txt	a1910541990d3fb2
+7984	10932	8184987598698461	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp	f1d797e387380d8d
+8986	11151	8184987601433142	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	9bae1bfd7a2413ee
+4143	6023	8184987549169758	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	91804cade8c16205
+5531	8568	8184987572888584	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	1f563530925e9f03
+2288	3433	8184987523373467	sstudio_autogen/timestamp	1fcdf89f03ee24e4
+7984	10932	8184987598698461	.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.aotstats	f1d797e387380d8d
+2288	3433	8184987523373467	sstudio_autogen/mocs_compilation.cpp	1fcdf89f03ee24e4
+4436	7641	8184987564248871	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	8422467104ab8c08
+62	242	8184987492641612	.qt/sstudio_qml.txt	be9ea273aacf3d41
+62	242	8184987492641612	C:/8. QUAN LY CTV/build/windows/.qt/sstudio_qml.txt	be9ea273aacf3d41
+4113	6711	8184987554383244	.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	4856083861b17f23
+77	2288	8184987513108007	C:/8. QUAN LY CTV/build/windows/.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+2288	3433	8184987523373467	C:/8. QUAN LY CTV/build/windows/sstudio_autogen/timestamp	1fcdf89f03ee24e4
+4164	6207	8184987550825338	.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp	ac993b9e668a9a76
+32806	54240	8184987818429182	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.obj	fcd306c3be8aa6f
+2288	3433	8184987523373467	C:/8. QUAN LY CTV/build/windows/sstudio_autogen/mocs_compilation.cpp	1fcdf89f03ee24e4
+8570	11277	8184987602624641	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp	d163b200eea09ea1
+4816	5013	8182675180376647	.qt/rcc/qrc_qmake_SStudio.cpp	5788f398c40c05fe
+5972	9562	8184987583467902	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp	e1bb0832e0b742bd
+4276	7114	8184987557844577	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	7d507b976e07784e
+4816	5013	8182675180376647	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_qmake_SStudio.cpp	5788f398c40c05fe
+3434	3541	8184987525655197	meta_types/sstudio_json_file_list.txt	95eae8a14abed3c1
+11945	31671	8184987609823879	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.obj	6b91adf2df07050e
+6941	10340	8184987591901056	.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp	1685d70069838cac
+4102	5864	8184987544191436	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	d816339505a8f494
+3444	3707	8184987527278251	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+34038	49051	8184987830746120	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.obj	b957000bd2695b5e
+5972	9562	8184987583467902	.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.aotstats	e1bb0832e0b742bd
+3434	3541	8184987525655197	meta_types/sstudio_json_file_list.txt.timestamp	95eae8a14abed3c1
+3542	3743	8184987527628158	meta_types/qt6sstudio_release_metatypes.json	65b5dd5fb6846fd7
+3434	3541	8184987525655197	C:/8. QUAN LY CTV/build/windows/meta_types/sstudio_json_file_list.txt	95eae8a14abed3c1
+3434	3541	8184987525655197	C:/8. QUAN LY CTV/build/windows/meta_types/sstudio_json_file_list.txt.timestamp	95eae8a14abed3c1
+12291	33905	8184987613284640	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.obj	7267ad0e39b41a6e
+4183	6146	8184987549309697	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	e0f4a464c084878a
+7748	10856	8184987597127939	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	d3479f68c802fb79
+4833	6687	8182675186119057	.rcc/qmlcache/sstudio_qmlcache_loader.cpp	7bfd628ae0cb0454
+4833	6687	8182675186119057	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qmlcache_loader.cpp	7bfd628ae0cb0454
+7549	10710	8184987594943329	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp	ea0fa4af2890be5a
+4102	5864	8184987544191436	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	d816339505a8f494
+7710	10801	8184987596177809	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	719710cd4130e72e
+3444	3707	8184987527278251	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+6148	9863	8184987586998361	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp	cbcc9cd2b0078ad1
+3542	3743	8184987527628158	meta_types/qt6sstudio_release_metatypes.json.gen	65b5dd5fb6846fd7
+9190	11465	8184987604547628	.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp	2dba9094415aa45d
+4211	6437	8184987552682462	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	333b8da8a1a28586
+4164	6207	8184987550825338	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp	ac993b9e668a9a76
+4370	7547	8184987563758882	.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	9d547a719d019d3
+3542	3743	8184987527628158	C:/8. QUAN LY CTV/build/windows/meta_types/qt6sstudio_release_metatypes.json.gen	65b5dd5fb6846fd7
+5226	8662	8184987573088590	.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.aotstats	a66f2129f156467d
+3542	3743	8184987527628158	C:/8. QUAN LY CTV/build/windows/meta_types/qt6sstudio_release_metatypes.json	65b5dd5fb6846fd7
+4211	6437	8184987552682462	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	333b8da8a1a28586
+4127	5971	8184987547255730	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	549a21b90d902f8
+31736	46571	8184987807725427	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.obj	fd0d5dcae6070fa3
+3743	4090	8184987529690179	sstudio_qmltyperegistrations.cpp	10fb9f6b1e91d5bb
+3743	4090	8184987529690179	SStudio/sstudio.qmltypes	10fb9f6b1e91d5bb
+4091	6940	8184987556564517	.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	b24492932ef4d6a9
+3743	4090	8184987529690179	C:/8. QUAN LY CTV/build/windows/sstudio_qmltyperegistrations.cpp	10fb9f6b1e91d5bb
+4143	6023	8184987549169758	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	91804cade8c16205
+3743	4090	8184987529690179	C:/8. QUAN LY CTV/build/windows/SStudio/sstudio.qmltypes	10fb9f6b1e91d5bb
+8954	11249	8184987602414620	.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.aotstats	98149e685a48301
+4102	5864	8184987544191436	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	d816339505a8f494
+4102	5864	8184987544191436	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	d816339505a8f494
+5088	8376	8184987571317053	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp	c1dbcbc0a16435ac
+4127	5971	8184987547255730	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	549a21b90d902f8
+5531	8568	8184987572888584	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp	1f563530925e9f03
+4771	7852	8184987564734223	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	1c4b9003269104bd
+4127	5971	8184987547255730	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	549a21b90d902f8
+4127	5971	8184987547255730	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	549a21b90d902f8
+4143	6023	8184987549169758	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	91804cade8c16205
+4113	6711	8184987554383244	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	4856083861b17f23
+4143	6023	8184987549169758	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	91804cade8c16205
+8804	11363	8184987603477403	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp	a4fecb2b41883dd6
+4164	6207	8184987550825338	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	ac993b9e668a9a76
+34168	50614	8184987832057526	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.obj	e71880e9d24d22b8
+4164	6207	8184987550825338	.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	ac993b9e668a9a76
+4183	6146	8184987549309697	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	e0f4a464c084878a
+4183	6146	8184987549309697	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	e0f4a464c084878a
+648	777	8182459836737154	.qt/rcc/qrc_sstudio_raw_qml_0_extra_qmldirs.cpp	cf16c16c38d654ac
+34682	48898	8184987837193683	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.obj	28f56bf3928c2d6b
+4183	6146	8184987549309697	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	e0f4a464c084878a
+4113	6711	8184987554383244	.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.aotstats	4856083861b17f23
+4091	6940	8184987556564517	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Main_qml.cpp	b24492932ef4d6a9
+11845	33273	8184987608821468	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.obj	35d71c2aa95dbd34
+5477	8803	8184987575723740	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	8c55e58a82804b92
+4113	6711	8184987554383244	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.aotstats	4856083861b17f23
+4091	6940	8184987556564517	.rcc/qmlcache/sstudio_qml/Main_qml.cpp	b24492932ef4d6a9
+4320	6991	8184987556334436	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp	abfb5494294b2074
+4091	6940	8184987556564517	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	b24492932ef4d6a9
+34646	54274	8184987836826785	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.obj	caa9d05ae910cf2b
+4211	6437	8184987552682462	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	333b8da8a1a28586
+4211	6437	8184987552682462	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	333b8da8a1a28586
+4276	7114	8184987557844577	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp	7d507b976e07784e
+4973	7983	8184987567591584	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.aotstats	9064f2cde252b61f
+4320	6991	8184987556334436	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	abfb5494294b2074
+4276	7114	8184987557844577	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	7d507b976e07784e
+4276	7114	8184987557844577	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp	7d507b976e07784e
+4320	6991	8184987556334436	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp	abfb5494294b2074
+4320	6991	8184987556334436	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	abfb5494294b2074
+4240	6471	8184987552972464	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	51931012e00b0b5e
+4240	6471	8184987552972464	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	51931012e00b0b5e
+5810	9072	8184987577730175	.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.aotstats	d8d48ad30b8a87a1
+4240	6471	8184987552972464	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	51931012e00b0b5e
+4240	6471	8184987552972464	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	51931012e00b0b5e
+4851	7746	8184987564488887	.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp	1eb25e2811165f4d
+7643	10725	8184987594468028	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	c8690f6af6451c5f
+4851	7746	8184987564488887	.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.aotstats	1eb25e2811165f4d
+4851	7746	8184987564488887	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp	1eb25e2811165f4d
+4851	7746	8184987564488887	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.aotstats	1eb25e2811165f4d
+8377	11031	8184987599992642	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	9d7c1637255e3e13
+4675	7513	8184987563453612	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	bba9dfdca51d1d89
+4675	7513	8184987563453612	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.aotstats	bba9dfdca51d1d89
+7549	10710	8184987594943329	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	ea0fa4af2890be5a
+6438	9874	8184987586948333	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	4342eaf6884ac31b
+5226	8662	8184987573088590	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	a66f2129f156467d
+4675	7513	8184987563453612	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	bba9dfdca51d1d89
+4675	7513	8184987563453612	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.aotstats	bba9dfdca51d1d89
+4771	7852	8184987564734223	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	1c4b9003269104bd
+10275	29169	8182459198451595	CMakeFiles/sstudio.dir/src/models/RecordListModel.cpp.obj	79be9e36d7e44373
+4771	7852	8184987564734223	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	1c4b9003269104bd
+7116	10374	8184987592504816	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	c0f2ccbaa1b092fa
+4771	7852	8184987564734223	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	1c4b9003269104bd
+4604	7709	8184987564308889	.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	569b327db802ec0
+4604	7709	8184987564308889	.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.aotstats	569b327db802ec0
+8663	11374	8184987603597370	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	c9d9684ef681753a
+4604	7709	8184987564308889	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	569b327db802ec0
+6438	9874	8184987586948333	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	4342eaf6884ac31b
+4604	7709	8184987564308889	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.aotstats	569b327db802ec0
+4370	7547	8184987563758882	.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	9d547a719d019d3
+4370	7547	8184987563758882	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	9d547a719d019d3
+4370	7547	8184987563758882	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	9d547a719d019d3
+8570	11277	8184987602624641	.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp	d163b200eea09ea1
+4973	7983	8184987567591584	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	9064f2cde252b61f
+10203	29813	8182459197726938	CMakeFiles/sstudio.dir/src/core/AppConfig.cpp.obj	527485e28b50654c
+4973	7983	8184987567591584	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	9064f2cde252b61f
+4973	7983	8184987567591584	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.aotstats	9064f2cde252b61f
+6713	10364	8184987591561077	.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.aotstats	c1d222a9fb2ea7f0
+5088	8376	8184987571317053	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	c1dbcbc0a16435ac
+9073	11450	8184987604397679	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.aotstats	a66a152f434735b4
+5088	8376	8184987571317053	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp	c1dbcbc0a16435ac
+5088	8376	8184987571317053	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	c1dbcbc0a16435ac
+5226	8662	8184987573088590	.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	a66f2129f156467d
+5226	8662	8184987573088590	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.aotstats	a66f2129f156467d
+5307	9037	8184987577660172	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+5307	9037	8184987577660172	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+43617	54953	8184987926540603	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.obj	484fdfe96003ea8
+5307	9037	8184987577660172	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+5307	9037	8184987577660172	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+5477	8803	8184987575723740	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.aotstats	8c55e58a82804b92
+7710	10801	8184987596177809	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	719710cd4130e72e
+5477	8803	8184987575723740	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	8c55e58a82804b92
+11526	32806	8184987605626696	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/Main_qml.cpp.obj	eb014170a49b67ce
+5477	8803	8184987575723740	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.aotstats	8c55e58a82804b92
+5531	8568	8184987572888584	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp	1f563530925e9f03
+5531	8568	8184987572888584	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	1f563530925e9f03
+5866	8985	8184987576784640	.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp	cdae091fb4710d87
+8986	11151	8184987601433142	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp	9bae1bfd7a2413ee
+5866	8985	8184987576784640	.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.aotstats	cdae091fb4710d87
+5866	8985	8184987576784640	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp	cdae091fb4710d87
+11505	30362	8184987605412153	CMakeFiles/sstudio.dir/sstudio_qmltyperegistrations.cpp.obj	551c18fde55347ca
+9073	11450	8184987604397679	.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.aotstats	a66a152f434735b4
+5866	8985	8184987576784640	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.aotstats	cdae091fb4710d87
+5972	9562	8184987583467902	.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp	e1bb0832e0b742bd
+5972	9562	8184987583467902	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.aotstats	e1bb0832e0b742bd
+6208	9697	8184987583936830	.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp	a641051e0c86f5a
+7935	10974	8184987599128465	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp	64e096c3eaaf1382
+6208	9697	8184987583936830	.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.aotstats	a641051e0c86f5a
+6208	9697	8184987583936830	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp	a641051e0c86f5a
+32539	53986	8184987815758061	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.obj	4ebc1e83efc71bb0
+6208	9697	8184987583936830	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.aotstats	a641051e0c86f5a
+6025	9189	8184987580080602	.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp	2d43ab4552ca67ab
+6025	9189	8184987580080602	.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	2d43ab4552ca67ab
+6025	9189	8184987580080602	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp	2d43ab4552ca67ab
+46731	57270	8184987957674671	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.obj	38922a72d7ed9596
+6025	9189	8184987580080602	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	2d43ab4552ca67ab
+12430	34682	8184987614683352	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.obj	3fb8ded91092845b
+5810	9072	8184987577730175	.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	d8d48ad30b8a87a1
+5810	9072	8184987577730175	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	d8d48ad30b8a87a1
+5810	9072	8184987577730175	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.aotstats	d8d48ad30b8a87a1
+9038	11194	8184987601839159	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	e81e4c8edd2e2cab
+5756	8952	8184987576325540	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp	a1f0f182719552c4
+8377	11031	8184987599992642	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.aotstats	9d7c1637255e3e13
+5756	8952	8184987576325540	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	a1f0f182719552c4
+5756	8952	8184987576325540	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp	a1f0f182719552c4
+5756	8952	8184987576325540	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	a1f0f182719552c4
+38878	55561	8184987879149017	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.obj	7892e941b4155cab
+7710	10801	8184987596177809	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	719710cd4130e72e
+6148	9863	8184987586998361	.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp	cbcc9cd2b0078ad1
+6148	9863	8184987586998361	.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.aotstats	cbcc9cd2b0078ad1
+6472	10230	8184987590878403	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	773b1b70e037d878
+6148	9863	8184987586998361	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.aotstats	cbcc9cd2b0078ad1
+6941	10340	8184987591901056	.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.aotstats	1685d70069838cac
+6941	10340	8184987591901056	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp	1685d70069838cac
+6941	10340	8184987591901056	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.aotstats	1685d70069838cac
+7514	10823	8184987596737785	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	ba6da019b5381777
+7514	10823	8184987596737785	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.aotstats	ba6da019b5381777
+7024	10636	8184987593855216	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp	b4e41490d2a58f22
+7116	10374	8184987592504816	.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	c0f2ccbaa1b092fa
+7514	10823	8184987596737785	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	ba6da019b5381777
+7514	10823	8184987596737785	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.aotstats	ba6da019b5381777
+6438	9874	8184987586948333	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	4342eaf6884ac31b
+6438	9874	8184987586948333	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	4342eaf6884ac31b
+7643	10725	8184987594468028	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp	c8690f6af6451c5f
+7643	10725	8184987594468028	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	c8690f6af6451c5f
+7643	10725	8184987594468028	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp	c8690f6af6451c5f
+9038	11194	8184987601839159	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	e81e4c8edd2e2cab
+7748	10856	8184987597127939	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	d3479f68c802fb79
+7748	10856	8184987597127939	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	d3479f68c802fb79
+7748	10856	8184987597127939	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	d3479f68c802fb79
+7549	10710	8184987594943329	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp	ea0fa4af2890be5a
+7935	10974	8184987599128465	.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp	64e096c3eaaf1382
+34770	52902	8184987838059515	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.obj	6f5a2921488444d2
+7549	10710	8184987594943329	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	ea0fa4af2890be5a
+6713	10364	8184987591561077	.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp	c1d222a9fb2ea7f0
+6713	10364	8184987591561077	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp	c1d222a9fb2ea7f0
+6713	10364	8184987591561077	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.aotstats	c1d222a9fb2ea7f0
+8570	11277	8184987602624641	.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	d163b200eea09ea1
+8570	11277	8184987602624641	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	d163b200eea09ea1
+11625	29525	8184987606618041	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.obj	387537ed9200a2cb
+7024	10636	8184987593855216	.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	b4e41490d2a58f22
+8377	11031	8184987599992642	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	9d7c1637255e3e13
+8377	11031	8184987599992642	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.aotstats	9d7c1637255e3e13
+4524	7934	8184987564894218	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.aotstats	951088bd70d1aa5f
+7116	10374	8184987592504816	.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp	c0f2ccbaa1b092fa
+34212	55536	8184987832497513	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.obj	b6d85edc201dfd55
+7116	10374	8184987592504816	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp	c0f2ccbaa1b092fa
+7024	10636	8184987593855216	.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp	b4e41490d2a58f22
+30581	46730	8184987796174836	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.obj	e97c75027ef8710f
+7024	10636	8184987593855216	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	b4e41490d2a58f22
+7854	11029	8184987600002630	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	995d529ae123f5be
+47433	52870	8184987964701805	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.obj	df9358fad202aee1
+7854	11029	8184987600002630	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	995d529ae123f5be
+7854	11029	8184987600002630	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	995d529ae123f5be
+7854	11029	8184987600002630	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	995d529ae123f5be
+7710	10801	8184987596177809	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	719710cd4130e72e
+9073	11450	8184987604397679	.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	a66a152f434735b4
+7984	10932	8184987598698461	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.aotstats	f1d797e387380d8d
+9073	11450	8184987604397679	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	a66a152f434735b4
+8986	11151	8184987601433142	.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp	9bae1bfd7a2413ee
+4524	7934	8184987564894218	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp	951088bd70d1aa5f
+8986	11151	8184987601433142	.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	9bae1bfd7a2413ee
+8954	11249	8184987602414620	.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp	98149e685a48301
+8954	11249	8184987602414620	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp	98149e685a48301
+8954	11249	8184987602414620	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.aotstats	98149e685a48301
+32231	49481	8184987812679947	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.obj	7c042bcdabfb7b5b
+9038	11194	8184987601839159	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	e81e4c8edd2e2cab
+9038	11194	8184987601839159	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	e81e4c8edd2e2cab
+8663	11374	8184987603597370	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp	c9d9684ef681753a
+8663	11374	8184987603597370	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	c9d9684ef681753a
+8663	11374	8184987603597370	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp	c9d9684ef681753a
+9190	11465	8184987604547628	.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.aotstats	2dba9094415aa45d
+9190	11465	8184987604547628	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp	2dba9094415aa45d
+9190	11465	8184987604547628	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.aotstats	2dba9094415aa45d
+8804	11363	8184987603477403	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp	a4fecb2b41883dd6
+8804	11363	8184987603477403	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	a4fecb2b41883dd6
+4436	7641	8184987564248871	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.aotstats	8422467104ab8c08
+8804	11363	8184987603477403	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	a4fecb2b41883dd6
+16669	18003	8182675297322016	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_qmake_SStudio.cpp.obj	7fd83a85cf2b1ddb
+11466	34645	8184987605026802	CMakeFiles/sstudio.dir/sstudio_autogen/mocs_compilation.cpp.obj	3047e3cdccf83915
+11551	27429	8184987605907943	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.obj	542a315cd8f1c7fe
+11760	32231	8184987607966447	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.obj	981162324d6fed09
+11888	25675	8182581604515923	CMakeFiles/sstudio.dir/src/models/CtvFilterModel.cpp.obj	2424e12633f9c152
+11651	31735	8184987606878101	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.obj	ac03274a4cbcbf48
+16692	38239	8182675297552040	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qmlcache_loader.cpp.obj	9dfc2238ea979a36
+10650	30067	8182516874088957	CMakeFiles/sstudio.dir/src/core/SupabaseClient.cpp.obj	e3239a772bf5e198
+11814	34769	8184987608511350	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.obj	3dfb46c1a90f2dae
+10245	29861	8182459198156907	CMakeFiles/sstudio.dir/src/core/RealtimeClient.cpp.obj	8932474f3ca85764
+11677	30859	8184987607138044	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.obj	25dc22dd09eda854
+11734	30580	8184987607711243	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.obj	8db0061650922777
+12246	32701	8184987612834602	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.obj	2863fae16d3d9f14
+698	2957	8182489376139042	CMakeFiles/sstudio.dir/src/main.cpp.obj	56ce6fe98f248878
+11601	34037	8184987606378047	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.obj	a37403f0d875fd53
+31671	48016	8184987807080845	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.obj	6d71615e1b286e9c
+11577	36674	8184987606138119	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.obj	e016fc97320cad66
+12087	33626	8184987611238092	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.obj	29cdf9c0fe7aadf4
+12182	34168	8184987612194576	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.obj	18d8ea930eeccfb4
+11786	34276	8184987608226455	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.obj	385e7891bc3733b5
+12359	32538	8184987613954674	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.obj	36e750143c2ca391
+41671	54830	8184987907076198	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.obj	4fc0936d9a627379
+11487	57895	8184987605236907	CMakeFiles/sstudio.dir/src/Backend.cpp.obj	e815775c8203bff9
+12540	32267	8184987615774129	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.obj	e0ab0fb90fab16ac
+27430	38877	8184987764668069	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.obj	11c44d65f0759dbf
+29948	41670	8184987789854066	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.obj	e0e4fd9af35b2e16
+12055	34210	8184987610924534	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.obj	80217f4e7f24d5a9
+46572	55881	8184987956089153	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.obj	57d160dceb7c5d7e
+12489	35466	8184987615258933	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.obj	17196c45696d8684
+30860	47432	8184987798973619	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.obj	6f6e81a23a4f5a37
+35467	52899	8184987845042342	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.obj	873d83b2d539c884
+30363	43617	8184987793995899	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.obj	84273deb7abecb01
+12594	29948	8184987616314884	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.obj	697b2de0740bc563
+33626	49367	8184987826631114	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.obj	4648ef658e2a24c
+29526	47087	8184987785620907	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.obj	dded3171e01e6190
+34277	53241	8184987833137479	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.obj	f486cd925dc4679b
+33906	50242	8184987829433874	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.obj	5d2cd44879c2f635
+7935	10974	8184987599128465	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	64e096c3eaaf1382
+32702	51580	8184987817379117	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.obj	fcf94f888603da5c
+33273	52985	8184987823100841	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.obj	b7a2587d6eeea60c
+36676	54705	8184987857146043	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.obj	1605ebbdd086743a
+47087	56929	8184987961237874	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.obj	1c23ddf3f8977ea2
+57896	58966	8184988069321630	SStudioCTV.exe	50ac4e0f6de7607b
+44	4547	8185061230280925	build.ninja	fe605ef14d44a739
+648	777	8182459836737154	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0_extra_qmldirs.cpp	cf16c16c38d654ac
+29358	29953	8182460122701177	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0_extra_qmldirs.cpp.obj	b9221dce10ee58b7
+6472	10230	8184987590878403	.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	773b1b70e037d878
+6472	10230	8184987590878403	.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.aotstats	773b1b70e037d878
+6472	10230	8184987590878403	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.aotstats	773b1b70e037d878
+32267	49397	8184987813039931	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.obj	90e1d03b25f457ed
+4524	7934	8184987564894218	.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp	951088bd70d1aa5f
+4524	7934	8184987564894218	.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.aotstats	951088bd70d1aa5f
+7935	10974	8184987599128465	.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	64e096c3eaaf1382
+7984	10932	8184987598698461	.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp	f1d797e387380d8d
+4436	7641	8184987564248871	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	8422467104ab8c08
+4436	7641	8184987564248871	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.aotstats	8422467104ab8c08
+90	4976	8185061230280925	build.ninja	fe605ef14d44a739
+83	337	8185061234190589	.qt/sstudio_qml.txt	be9ea273aacf3d41
+83	337	8185061234190589	C:/8. QUAN LY CTV/build/windows/.qt/sstudio_qml.txt	be9ea273aacf3d41
+98	1995	8185061250802180	.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+98	1995	8185061250802180	C:/8. QUAN LY CTV/build/windows/.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+1996	3301	8185061262140662	sstudio_autogen/timestamp	1fcdf89f03ee24e4
+1996	3301	8185061262140662	sstudio_autogen/mocs_compilation.cpp	1fcdf89f03ee24e4
+1996	3301	8185061262140662	C:/8. QUAN LY CTV/build/windows/sstudio_autogen/timestamp	1fcdf89f03ee24e4
+1996	3301	8185061262140662	C:/8. QUAN LY CTV/build/windows/sstudio_autogen/mocs_compilation.cpp	1fcdf89f03ee24e4
+3302	3443	8185061265262489	meta_types/sstudio_json_file_list.txt	95eae8a14abed3c1
+3302	3443	8185061265262489	meta_types/sstudio_json_file_list.txt.timestamp	95eae8a14abed3c1
+3302	3443	8185061265262489	C:/8. QUAN LY CTV/build/windows/meta_types/sstudio_json_file_list.txt	95eae8a14abed3c1
+3302	3443	8185061265262489	C:/8. QUAN LY CTV/build/windows/meta_types/sstudio_json_file_list.txt.timestamp	95eae8a14abed3c1
+3312	3471	8185061265402480	.qt/rcc/qrc_qmake_SStudio.cpp	5788f398c40c05fe
+3312	3471	8185061265402480	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_qmake_SStudio.cpp	5788f398c40c05fe
+3334	3790	8185061268616788	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+3334	3790	8185061268616788	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+3443	3812	8185061268815854	meta_types/qt6sstudio_release_metatypes.json.gen	65b5dd5fb6846fd7
+3443	3812	8185061268815854	meta_types/qt6sstudio_release_metatypes.json	65b5dd5fb6846fd7
+3443	3812	8185061268815854	C:/8. QUAN LY CTV/build/windows/meta_types/qt6sstudio_release_metatypes.json.gen	65b5dd5fb6846fd7
+3443	3812	8185061268815854	C:/8. QUAN LY CTV/build/windows/meta_types/qt6sstudio_release_metatypes.json	65b5dd5fb6846fd7
+3323	3857	8185061268885863	.rcc/qmlcache/sstudio_qmlcache_loader.cpp	7bfd628ae0cb0454
+3323	3857	8185061268885863	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qmlcache_loader.cpp	7bfd628ae0cb0454
+3815	4551	8185061274447861	sstudio_qmltyperegistrations.cpp	10fb9f6b1e91d5bb
+3815	4551	8185061274447861	SStudio/sstudio.qmltypes	10fb9f6b1e91d5bb
+3815	4551	8185061274447861	C:/8. QUAN LY CTV/build/windows/sstudio_qmltyperegistrations.cpp	10fb9f6b1e91d5bb
+3815	4551	8185061274447861	C:/8. QUAN LY CTV/build/windows/SStudio/sstudio.qmltypes	10fb9f6b1e91d5bb
+4578	6868	8185061292181782	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	d816339505a8f494
+4578	6868	8185061292181782	.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	d816339505a8f494
+4578	6868	8185061292181782	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp	d816339505a8f494
+4578	6868	8185061292181782	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.aotstats	d816339505a8f494
+4600	7202	8185061295819546	.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp	b8e95eb89cc4b46a
+4600	7202	8185061295819546	.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.aotstats	b8e95eb89cc4b46a
+4600	7202	8185061295819546	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp	b8e95eb89cc4b46a
+4600	7202	8185061295819546	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.aotstats	b8e95eb89cc4b46a
+4677	7403	8185061301455496	.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp	ac993b9e668a9a76
+4677	7403	8185061301455496	.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	ac993b9e668a9a76
+4677	7403	8185061301455496	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp	ac993b9e668a9a76
+4677	7403	8185061301455496	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.aotstats	ac993b9e668a9a76
+4633	7458	8185061301894269	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	549a21b90d902f8
+4633	7458	8185061301894269	.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	549a21b90d902f8
+4633	7458	8185061301894269	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp	549a21b90d902f8
+4633	7458	8185061301894269	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.aotstats	549a21b90d902f8
+4652	7627	8185061301626899	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	91804cade8c16205
+4652	7627	8185061301626899	.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	91804cade8c16205
+4652	7627	8185061301626899	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp	91804cade8c16205
+4652	7627	8185061301626899	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.aotstats	91804cade8c16205
+4616	7967	8185061306342829	.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	4856083861b17f23
+4616	7967	8185061306342829	.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.aotstats	4856083861b17f23
+4616	7967	8185061306342829	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp	4856083861b17f23
+4616	7967	8185061306342829	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.aotstats	4856083861b17f23
+4807	8209	8185061309231574	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	51931012e00b0b5e
+4807	8209	8185061309231574	.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	51931012e00b0b5e
+4807	8209	8185061309231574	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp	51931012e00b0b5e
+4807	8209	8185061309231574	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.aotstats	51931012e00b0b5e
+4756	8247	8185061308410864	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	333b8da8a1a28586
+4756	8247	8185061308410864	.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	333b8da8a1a28586
+4756	8247	8185061308410864	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp	333b8da8a1a28586
+4756	8247	8185061308410864	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.aotstats	333b8da8a1a28586
+4713	8281	8185061310182166	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	e0f4a464c084878a
+4713	8281	8185061310182166	.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	e0f4a464c084878a
+4713	8281	8185061310182166	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp	e0f4a464c084878a
+4713	8281	8185061310182166	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.aotstats	e0f4a464c084878a
+4927	8515	8185061314019427	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp	abfb5494294b2074
+4927	8515	8185061314019427	.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	abfb5494294b2074
+4927	8515	8185061314019427	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp	abfb5494294b2074
+4927	8515	8185061314019427	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.aotstats	abfb5494294b2074
+5009	8709	8185061315897228	.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	9d547a719d019d3
+5009	8709	8185061315897228	.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	9d547a719d019d3
+5009	8709	8185061315897228	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp	9d547a719d019d3
+5009	8709	8185061315897228	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.aotstats	9d547a719d019d3
+4872	8741	8185061315677036	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp	7d507b976e07784e
+4872	8741	8185061315677036	.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	7d507b976e07784e
+4872	8741	8185061315677036	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp	7d507b976e07784e
+4872	8741	8185061315677036	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.aotstats	7d507b976e07784e
+5255	8844	8185061316337304	.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	569b327db802ec0
+5255	8844	8185061316337304	.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.aotstats	569b327db802ec0
+5255	8844	8185061316337304	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp	569b327db802ec0
+5255	8844	8185061316337304	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.aotstats	569b327db802ec0
+4552	8881	8185061315197323	.rcc/qmlcache/sstudio_qml/Main_qml.cpp	b24492932ef4d6a9
+4552	8881	8185061315197323	.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	b24492932ef4d6a9
+4552	8881	8185061315197323	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Main_qml.cpp	b24492932ef4d6a9
+4552	8881	8185061315197323	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Main_qml.cpp.aotstats	b24492932ef4d6a9
+5185	9138	8185061318497198	.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp	951088bd70d1aa5f
+5185	9138	8185061318497198	.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.aotstats	951088bd70d1aa5f
+5185	9138	8185061318497198	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp	951088bd70d1aa5f
+5185	9138	8185061318497198	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.aotstats	951088bd70d1aa5f
+5100	9176	8185061317977128	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	8422467104ab8c08
+5100	9176	8185061317977128	.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.aotstats	8422467104ab8c08
+5100	9176	8185061317977128	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp	8422467104ab8c08
+5100	9176	8185061317977128	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.aotstats	8422467104ab8c08
+5639	9365	8185061320817278	.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp	1eb25e2811165f4d
+5639	9365	8185061320817278	.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.aotstats	1eb25e2811165f4d
+5639	9365	8185061320817278	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp	1eb25e2811165f4d
+5639	9365	8185061320817278	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.aotstats	1eb25e2811165f4d
+5435	9477	8185061322177178	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	bba9dfdca51d1d89
+5435	9477	8185061322177178	.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.aotstats	bba9dfdca51d1d89
+5435	9477	8185061322177178	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp	bba9dfdca51d1d89
+5435	9477	8185061322177178	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.aotstats	bba9dfdca51d1d89
+5551	9505	8185061321977130	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	1c4b9003269104bd
+5551	9505	8185061321977130	.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	1c4b9003269104bd
+5551	9505	8185061321977130	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp	1c4b9003269104bd
+5551	9505	8185061321977130	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.aotstats	1c4b9003269104bd
+5922	10007	8185061327075825	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	9064f2cde252b61f
+5922	10007	8185061327075825	.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.aotstats	9064f2cde252b61f
+5922	10007	8185061327075825	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp	9064f2cde252b61f
+5922	10007	8185061327075825	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.aotstats	9064f2cde252b61f
+6241	10113	8185061328690619	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+6241	10113	8185061328690619	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+6241	10113	8185061328690619	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+6241	10113	8185061328690619	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+6306	10164	8185061329151873	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	8c55e58a82804b92
+6306	10164	8185061329151873	.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.aotstats	8c55e58a82804b92
+6306	10164	8185061329151873	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp	8c55e58a82804b92
+6306	10164	8185061329151873	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.aotstats	8c55e58a82804b92
+6112	10481	8185061332909251	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp	c1dbcbc0a16435ac
+6112	10481	8185061332909251	.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	c1dbcbc0a16435ac
+6112	10481	8185061332909251	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp	c1dbcbc0a16435ac
+6112	10481	8185061332909251	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.aotstats	c1dbcbc0a16435ac
+7460	10520	8185061334116143	.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp	2d43ab4552ca67ab
+7460	10520	8185061334116143	.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	2d43ab4552ca67ab
+7460	10520	8185061334116143	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp	2d43ab4552ca67ab
+7460	10520	8185061334116143	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.aotstats	2d43ab4552ca67ab
+6397	10600	8185061332317977	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp	1f563530925e9f03
+6397	10600	8185061332317977	.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	1f563530925e9f03
+6397	10600	8185061332317977	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp	1f563530925e9f03
+6397	10600	8185061332317977	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.aotstats	1f563530925e9f03
+7203	10685	8185061335146143	.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp	cdae091fb4710d87
+7203	10685	8185061335146143	.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.aotstats	cdae091fb4710d87
+7203	10685	8185061335146143	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp	cdae091fb4710d87
+7203	10685	8185061335146143	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.aotstats	cdae091fb4710d87
+7969	10747	8185061335716478	.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp	a641051e0c86f5a
+7969	10747	8185061335716478	.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.aotstats	a641051e0c86f5a
+7969	10747	8185061335716478	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp	a641051e0c86f5a
+7969	10747	8185061335716478	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.aotstats	a641051e0c86f5a
+7405	11207	8185061340151274	.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp	e1bb0832e0b742bd
+7405	11207	8185061340151274	.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.aotstats	e1bb0832e0b742bd
+7405	11207	8185061340151274	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp	e1bb0832e0b742bd
+7405	11207	8185061340151274	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.aotstats	e1bb0832e0b742bd
+6692	11242	8185061340161097	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp	a1f0f182719552c4
+6692	11242	8185061340161097	.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	a1f0f182719552c4
+6692	11242	8185061340161097	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp	a1f0f182719552c4
+6692	11242	8185061340161097	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.aotstats	a1f0f182719552c4
+6870	11634	8185061344914279	.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	d8d48ad30b8a87a1
+6870	11634	8185061344914279	.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.aotstats	d8d48ad30b8a87a1
+6870	11634	8185061344914279	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp	d8d48ad30b8a87a1
+6870	11634	8185061344914279	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.aotstats	d8d48ad30b8a87a1
+7629	11734	8185061344236030	.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp	cbcc9cd2b0078ad1
+7629	11734	8185061344236030	.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.aotstats	cbcc9cd2b0078ad1
+7629	11734	8185061344236030	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp	cbcc9cd2b0078ad1
+7629	11734	8185061344236030	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.aotstats	cbcc9cd2b0078ad1
+8211	11990	8185061347399904	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	4342eaf6884ac31b
+8211	11990	8185061347399904	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	4342eaf6884ac31b
+8211	11990	8185061347399904	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	4342eaf6884ac31b
+8211	11990	8185061347399904	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	4342eaf6884ac31b
+8846	12125	8185061348959520	.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp	c0f2ccbaa1b092fa
+8846	12125	8185061348959520	.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	c0f2ccbaa1b092fa
+8846	12125	8185061348959520	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp	c0f2ccbaa1b092fa
+8846	12125	8185061348959520	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.aotstats	c0f2ccbaa1b092fa
+8282	12248	8185061349367286	.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	773b1b70e037d878
+8282	12248	8185061349367286	.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.aotstats	773b1b70e037d878
+8282	12248	8185061349367286	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp	773b1b70e037d878
+8282	12248	8185061349367286	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.aotstats	773b1b70e037d878
+8882	12555	8185061352785568	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	ba6da019b5381777
+8882	12555	8185061352785568	.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.aotstats	ba6da019b5381777
+8882	12555	8185061352785568	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp	ba6da019b5381777
+8882	12555	8185061352785568	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.aotstats	ba6da019b5381777
+8249	12716	8185061355213885	.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp	f6c71b1196e56bbc
+8249	12716	8185061355213885	.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.aotstats	f6c71b1196e56bbc
+8249	12716	8185061355213885	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp	f6c71b1196e56bbc
+8249	12716	8185061355213885	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.aotstats	f6c71b1196e56bbc
+8517	12801	8185061354943907	.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp	c1d222a9fb2ea7f0
+8517	12801	8185061354943907	.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.aotstats	c1d222a9fb2ea7f0
+8517	12801	8185061354943907	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp	c1d222a9fb2ea7f0
+8517	12801	8185061354943907	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.aotstats	c1d222a9fb2ea7f0
+8710	12832	8185061355972148	.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp	1685d70069838cac
+8710	12832	8185061355972148	.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.aotstats	1685d70069838cac
+8710	12832	8185061355972148	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp	1685d70069838cac
+8710	12832	8185061355972148	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.aotstats	1685d70069838cac
+9140	12874	8185061355533966	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp	ea0fa4af2890be5a
+9140	12874	8185061355533966	.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	ea0fa4af2890be5a
+9140	12874	8185061355533966	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp	ea0fa4af2890be5a
+9140	12874	8185061355533966	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.aotstats	ea0fa4af2890be5a
+8742	13047	8185061357322151	.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp	b4e41490d2a58f22
+8742	13047	8185061357322151	.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	b4e41490d2a58f22
+8742	13047	8185061357322151	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp	b4e41490d2a58f22
+8742	13047	8185061357322151	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.aotstats	b4e41490d2a58f22
+9177	13086	8185061357782146	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp	c8690f6af6451c5f
+9177	13086	8185061357782146	.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	c8690f6af6451c5f
+9177	13086	8185061357782146	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp	c8690f6af6451c5f
+9177	13086	8185061357782146	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.aotstats	c8690f6af6451c5f
+9366	13253	8185061361088204	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	719710cd4130e72e
+9366	13253	8185061361088204	.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	719710cd4130e72e
+9366	13253	8185061361088204	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp	719710cd4130e72e
+9366	13253	8185061361088204	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.aotstats	719710cd4130e72e
+9479	13376	8185061361768320	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	d3479f68c802fb79
+9479	13376	8185061361768320	.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	d3479f68c802fb79
+9479	13376	8185061361768320	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp	d3479f68c802fb79
+9479	13376	8185061361768320	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.aotstats	d3479f68c802fb79
+9506	13705	8185061366145380	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	995d529ae123f5be
+9506	13705	8185061366145380	.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	995d529ae123f5be
+9506	13705	8185061366145380	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp	995d529ae123f5be
+9506	13705	8185061366145380	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.aotstats	995d529ae123f5be
+10521	13709	8185061365454132	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp	c9d9684ef681753a
+10521	13709	8185061365454132	.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	c9d9684ef681753a
+10521	13709	8185061365454132	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp	c9d9684ef681753a
+10521	13709	8185061365454132	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.aotstats	c9d9684ef681753a
+10166	13714	8185061365334388	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	9d7c1637255e3e13
+10166	13714	8185061365334388	.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.aotstats	9d7c1637255e3e13
+10166	13714	8185061365334388	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp	9d7c1637255e3e13
+10166	13714	8185061365334388	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.aotstats	9d7c1637255e3e13
+10483	13782	8185061367092872	.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp	d163b200eea09ea1
+10483	13782	8185061367092872	.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	d163b200eea09ea1
+10483	13782	8185061367092872	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp	d163b200eea09ea1
+10483	13782	8185061367092872	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.aotstats	d163b200eea09ea1
+10686	14105	8185061370279758	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	9e38c1df5b0208cc
+10686	14105	8185061370279758	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.aotstats	9e38c1df5b0208cc
+10686	14105	8185061370279758	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	9e38c1df5b0208cc
+10686	14105	8185061370279758	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.aotstats	9e38c1df5b0208cc
+10114	14115	8185061369739873	.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp	f1d797e387380d8d
+10114	14115	8185061369739873	.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.aotstats	f1d797e387380d8d
+10114	14115	8185061369739873	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp	f1d797e387380d8d
+10114	14115	8185061369739873	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.aotstats	f1d797e387380d8d
+10748	14118	8185061370179736	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	505a6c5fecffe19d
+10748	14118	8185061370179736	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	505a6c5fecffe19d
+10748	14118	8185061370179736	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	505a6c5fecffe19d
+10748	14118	8185061370179736	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	505a6c5fecffe19d
+10008	14170	8185061370969628	.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp	64e096c3eaaf1382
+10008	14170	8185061370969628	.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	64e096c3eaaf1382
+10008	14170	8185061370969628	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp	64e096c3eaaf1382
+10008	14170	8185061370969628	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.aotstats	64e096c3eaaf1382
+10601	14221	8185061372205177	.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp	be6897667aa872
+10601	14221	8185061372205177	.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp.aotstats	be6897667aa872
+10601	14221	8185061372205177	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp	be6897667aa872
+10601	14221	8185061372205177	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp.aotstats	be6897667aa872
+11735	14426	8185061374353436	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp	a4fecb2b41883dd6
+11735	14426	8185061374353436	.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	a4fecb2b41883dd6
+11735	14426	8185061374353436	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp	a4fecb2b41883dd6
+11735	14426	8185061374353436	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.aotstats	a4fecb2b41883dd6
+11208	14451	8185061374543422	.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp	7396aa5a0b671ca1
+11208	14451	8185061374543422	.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp.aotstats	7396aa5a0b671ca1
+11208	14451	8185061374543422	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp	7396aa5a0b671ca1
+11208	14451	8185061374543422	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp.aotstats	7396aa5a0b671ca1
+11991	14458	8185061374961461	.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp	98149e685a48301
+11991	14458	8185061374961461	.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.aotstats	98149e685a48301
+11991	14458	8185061374961461	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp	98149e685a48301
+11991	14458	8185061374961461	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.aotstats	98149e685a48301
+11243	14471	8185061375101430	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	6a27c0b16aff8ce
+11243	14471	8185061375101430	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	6a27c0b16aff8ce
+11243	14471	8185061375101430	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	6a27c0b16aff8ce
+11243	14471	8185061375101430	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	6a27c0b16aff8ce
+11635	14482	8185061375271220	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp	4797ff3d00b1da1d
+11635	14482	8185061375271220	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	4797ff3d00b1da1d
+11635	14482	8185061375271220	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp	4797ff3d00b1da1d
+11635	14482	8185061375271220	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	4797ff3d00b1da1d
+12250	14589	8185061376449083	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	e81e4c8edd2e2cab
+12250	14589	8185061376449083	.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	e81e4c8edd2e2cab
+12250	14589	8185061376449083	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp	e81e4c8edd2e2cab
+12250	14589	8185061376449083	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.aotstats	e81e4c8edd2e2cab
+12127	14617	8185061376719215	.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp	9bae1bfd7a2413ee
+12127	14617	8185061376719215	.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	9bae1bfd7a2413ee
+12127	14617	8185061376719215	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp	9bae1bfd7a2413ee
+12127	14617	8185061376719215	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.aotstats	9bae1bfd7a2413ee
+12557	14719	8185061377789179	.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	a66a152f434735b4
+12557	14719	8185061377789179	.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.aotstats	a66a152f434735b4
+12557	14719	8185061377789179	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp	a66a152f434735b4
+12557	14719	8185061377789179	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.aotstats	a66a152f434735b4
+12717	14750	8185061378080541	.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp	2dba9094415aa45d
+12717	14750	8185061378080541	.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.aotstats	2dba9094415aa45d
+12717	14750	8185061378080541	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp	2dba9094415aa45d
+12717	14750	8185061378080541	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.aotstats	2dba9094415aa45d
+6204	17282	8185061403544567	.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	a66f2129f156467d
+6204	17282	8185061403544567	.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.aotstats	a66f2129f156467d
+6204	17282	8185061403544567	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp	a66f2129f156467d
+6204	17282	8185061403544567	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.aotstats	a66f2129f156467d
+17354	19298	8185061404528970	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_qmake_SStudio.cpp.obj	7fd83a85cf2b1ddb
+17487	34160	8185061405859259	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.obj	2bf303cdff7fdce3
+17758	34939	8185061408573308	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/AppBackground_qml.cpp.obj	ac03274a4cbcbf48
+17682	37061	8185061407829607	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Icon_qml.cpp.obj	387537ed9200a2cb
+18184	37739	8185061412923636	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/IconButton_qml.cpp.obj	3dfb46c1a90f2dae
+17822	38280	8185061409220846	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/GlassPanel_qml.cpp.obj	25dc22dd09eda854
+17299	38380	8185061403975336	CMakeFiles/sstudio.dir/src/core/SupabaseClient.cpp.obj	e3239a772bf5e198
+17978	38426	8185061410780531	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Logo_qml.cpp.obj	8db0061650922777
+17607	38602	8185061407079579	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Icons_qml.cpp.obj	a37403f0d875fd53
+17446	39039	8185061405449019	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/Theme_qml.cpp.obj	542a315cd8f1c7fe
+18452	39459	8185061416003099	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/SelectField_qml.cpp.obj	29cdf9c0fe7aadf4
+17331	39780	8185061404295730	CMakeFiles/sstudio.dir/sstudio_qmltyperegistrations.cpp.obj	551c18fde55347ca
+18970	40095	8185061420694341	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCover_qml.cpp.obj	36e750143c2ca391
+17380	40371	8185061404799228	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qmlcache_loader.cpp.obj	9dfc2238ea979a36
+18055	41940	8185061411555199	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Avatar_qml.cpp.obj	981162324d6fed09
+18343	42035	8185061414420396	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ComboField_qml.cpp.obj	6b91adf2df07050e
+17410	42208	8185061405089069	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/Main_qml.cpp.obj	eb014170a49b67ce
+18613	42493	8185061417124583	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/StatCard_qml.cpp.obj	2863fae16d3d9f14
+18924	42779	8185061420235701	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ResponseBar_qml.cpp.obj	7267ad0e39b41a6e
+18405	42938	8185061415052486	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/DateField_qml.cpp.obj	80217f4e7f24d5a9
+18276	43710	8185061413770969	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/AppTextField_qml.cpp.obj	35d71c2aa95dbd34
+18117	44386	8185061412176138	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/AppButton_qml.cpp.obj	385e7891bc3733b5
+17283	44507	8185061403832646	CMakeFiles/sstudio.dir/sstudio_autogen/mocs_compilation.cpp.obj	3047e3cdccf83915
+18566	44602	8185061416654045	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/StatusBadge_qml.cpp.obj	18d8ea930eeccfb4
+19299	45400	8185061423981532	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/EventCard_qml.cpp.obj	3fb8ded91092845b
+17541	46191	8185061406410036	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/LoginPage_qml.cpp.obj	e016fc97320cad66
+34940	51414	8185061580389977	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.obj	e0ab0fb90fab16ac
+37062	51860	8185061601614154	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/InvitationCard_qml.cpp.obj	697b2de0740bc563
+34160	53112	8185061572597342	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/CtvTable_qml.cpp.obj	17196c45696d8684
+39460	53630	8185061625588443	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/NotificationList_qml.cpp.obj	6d71615e1b286e9c
+37740	54324	8185061608388699	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/BottomNavigation_qml.cpp.obj	11c44d65f0759dbf
+38381	54492	8185061614809583	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ConfirmDialog_qml.cpp.obj	e0e4fd9af35b2e16
+38427	55009	8185061615267837	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/PopupMenu_qml.cpp.obj	84273deb7abecb01
+38602	55042	8185061617018094	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/StateView_qml.cpp.obj	e97c75027ef8710f
+40096	57460	8185061631955651	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.obj	7c042bcdabfb7b5b
+40372	57901	8185061634711704	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.obj	33b829625a7c67cd
+39040	58030	8185061621395939	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Toast_qml.cpp.obj	6f6e81a23a4f5a37
+42939	58110	8185061660388706	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SchedulePage_qml.cpp.obj	4648ef658e2a24c
+39780	58185	8185061628793038	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/InfoRow_qml.cpp.obj	fd0d5dcae6070fa3
+41940	59852	8185061650394912	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ChangePasswordDialog_qml.cpp.obj	90e1d03b25f457ed
+38280	60020	8185061613801177	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ModalDialog_qml.cpp.obj	dded3171e01e6190
+44508	60310	8185061676100056	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ReportsPage_qml.cpp.obj	e71880e9d24d22b8
+44387	60607	8185061674864298	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/JobsPage_qml.cpp.obj	b957000bd2695b5e
+43711	61541	8185061668106671	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventsPage_qml.cpp.obj	5d2cd44879c2f635
+42493	62760	8185061655931781	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvManagePage_qml.cpp.obj	fcd306c3be8aa6f
+42779	63611	8185061658789159	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/OverviewPage_qml.cpp.obj	b7a2587d6eeea60c
+42035	63868	8185061651344571	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/ManagerShell_qml.cpp.obj	4ebc1e83efc71bb0
+42209	63969	8185061653079048	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PageHeader_qml.cpp.obj	fcf94f888603da5c
+45401	64433	8185061685012092	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvFormDialog_qml.cpp.obj	f486cd925dc4679b
+60607	66359	8185061837074817	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.obj	df9358fad202aee1
+51861	66681	8185061749598907	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventFormDialog_qml.cpp.obj	6f5a2921488444d2
+44603	66995	8185061677029657	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/SettingsPage_qml.cpp.obj	b6d85edc201dfd55
+51415	67182	8185061745143935	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/PositionFormDialog_qml.cpp.obj	28f56bf3928c2d6b
+46193	68338	8185061692922225	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/CtvDetailDialog_qml.cpp.obj	caa9d05ae910cf2b
+54325	68563	8185061774246370	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/RecordFormDialog_qml.cpp.obj	b32c1cd07703284c
+53631	68957	8185061767303951	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EventDetailDialog_qml.cpp.obj	1605ebbdd086743a
+55009	69531	8185061781090630	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.obj	f472c66eb301ea65
+54492	69729	8185061775916843	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.obj	ce85453f4fd7e4ad
+58186	69870	8185061812863730	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MySchedulePage_qml.cpp.obj	484fdfe96003ea8
+55042	70241	8185061781410359	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentHoldDialog_qml.cpp.obj	b716792675f2a4b5
+57460	70451	8185061805598263	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.obj	73140ed2298a7375
+53113	70634	8185061762115917	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/InviteDialog_qml.cpp.obj	873d83b2d539c884
+59853	70648	8185061829526913	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/MyJobsPage_qml.cpp.obj	57d160dceb7c5d7e
+57901	72700	8185061810007966	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.obj	bbd920e8cc723c43
+58111	72703	8185061812107967	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/HomePage_qml.cpp.obj	4fc0936d9a627379
+58031	72938	8185061811306461	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/CtvShell_qml.cpp.obj	7892e941b4155cab
+60311	73632	8185061834104569	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/InvitationDetail_qml.cpp.obj	1c23ddf3f8977ea2
+60021	73757	8185061831205809	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/mobile/AccountPage_qml.cpp.obj	38922a72d7ed9596
+17315	73941	8185061404145507	CMakeFiles/sstudio.dir/src/Backend.cpp.obj	e815775c8203bff9
+73941	75170	8185061970398763	SStudioCTV.exe	af43699064d0047
+38	222	8185064845411647	.qt/sstudio_qml.txt	be9ea273aacf3d41
+38	222	8185064845411647	C:/8. QUAN LY CTV/build/windows/.qt/sstudio_qml.txt	be9ea273aacf3d41
+49	1733	8185064860533352	.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+49	1733	8185064860533352	C:/8. QUAN LY CTV/build/windows/.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+1814	2608	8185064869061237	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+1814	2608	8185064869061237	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+1734	2666	8185064869528151	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+1734	2666	8185064869528151	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+1734	2666	8185064869528151	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+1734	2666	8185064869528151	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+1743	2796	8185064870869458	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	4342eaf6884ac31b
+1743	2796	8185064870869458	.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	4342eaf6884ac31b
+1743	2796	8185064870869458	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp	4342eaf6884ac31b
+1743	2796	8185064870869458	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.aotstats	4342eaf6884ac31b
+1751	2797	8185064870859470	.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp	f6c71b1196e56bbc
+1751	2797	8185064870859470	.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.aotstats	f6c71b1196e56bbc
+1751	2797	8185064870859470	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp	f6c71b1196e56bbc
+1751	2797	8185064870859470	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.aotstats	f6c71b1196e56bbc
+1773	2927	8185064872235233	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	505a6c5fecffe19d
+1773	2927	8185064872235233	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	505a6c5fecffe19d
+1773	2927	8185064872235233	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	505a6c5fecffe19d
+1773	2927	8185064872235233	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	505a6c5fecffe19d
+1761	2928	8185064872255398	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	9e38c1df5b0208cc
+1761	2928	8185064872255398	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.aotstats	9e38c1df5b0208cc
+1761	2928	8185064872255398	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	9e38c1df5b0208cc
+1761	2928	8185064872255398	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.aotstats	9e38c1df5b0208cc
+1785	2935	8185064872305390	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	6a27c0b16aff8ce
+1785	2935	8185064872305390	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	6a27c0b16aff8ce
+1785	2935	8185064872305390	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	6a27c0b16aff8ce
+1785	2935	8185064872305390	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	6a27c0b16aff8ce
+1799	2949	8185064872452161	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp	4797ff3d00b1da1d
+1799	2949	8185064872452161	.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	4797ff3d00b1da1d
+1799	2949	8185064872452161	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp	4797ff3d00b1da1d
+1799	2949	8185064872452161	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.aotstats	4797ff3d00b1da1d
+3090	7032	8185064874232279	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.obj	df9358fad202aee1
+2994	9061	8185064873262271	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.obj	ce85453f4fd7e4ad
+2979	9139	8185064873122283	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/ListPanel_qml.cpp.obj	33b829625a7c67cd
+2950	9620	8185064872822287	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.obj	e0ab0fb90fab16ac
+3037	9711	8185064873697016	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.obj	73140ed2298a7375
+2965	9965	8185064872972286	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/DataTable_qml.cpp.obj	7c042bcdabfb7b5b
+3016	10067	8185064873487081	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.obj	f472c66eb301ea65
+3057	10160	8185064873897053	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentChecksPage_qml.cpp.obj	bbd920e8cc723c43
+10160	11417	8185064944933144	SStudioCTV.exe	af43699064d0047
+45	247	8185065846603549	.qt/sstudio_qml.txt	be9ea273aacf3d41
+45	247	8185065846603549	C:/8. QUAN LY CTV/build/windows/.qt/sstudio_qml.txt	be9ea273aacf3d41
+59	2191	8185065866086188	.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+59	2191	8185065866086188	C:/8. QUAN LY CTV/build/windows/.qt/qml_imports/sstudio_build.cmake	b37df2c46fcf29fb
+2242	2943	8185065873413330	.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+2242	2943	8185065873413330	C:/8. QUAN LY CTV/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp	a4597d57d3f88337
+2192	2961	8185065873473359	.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp	b8e95eb89cc4b46a
+2192	2961	8185065873473359	.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.aotstats	b8e95eb89cc4b46a
+2192	2961	8185065873473359	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp	b8e95eb89cc4b46a
+2192	2961	8185065873473359	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.aotstats	b8e95eb89cc4b46a
+2200	3034	8185065874248737	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+2200	3034	8185065874248737	.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+2200	3034	8185065874248737	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp	105ad4249d6ad301
+2200	3034	8185065874248737	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.aotstats	105ad4249d6ad301
+2208	3216	8185065876094056	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	9e38c1df5b0208cc
+2208	3216	8185065876094056	.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.aotstats	9e38c1df5b0208cc
+2208	3216	8185065876094056	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp	9e38c1df5b0208cc
+2208	3216	8185065876094056	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.aotstats	9e38c1df5b0208cc
+2219	3222	8185065876164076	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	505a6c5fecffe19d
+2219	3222	8185065876164076	.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	505a6c5fecffe19d
+2219	3222	8185065876164076	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp	505a6c5fecffe19d
+2219	3222	8185065876164076	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.aotstats	505a6c5fecffe19d
+2230	3233	8185065876264095	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	6a27c0b16aff8ce
+2230	3233	8185065876264095	.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	6a27c0b16aff8ce
+2230	3233	8185065876264095	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp	6a27c0b16aff8ce
+2230	3233	8185065876264095	C:/8. QUAN LY CTV/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.aotstats	6a27c0b16aff8ce
+3335	6852	8185065877651284	CMakeFiles/sstudio.dir/build/windows/.qt/rcc/qrc_sstudio_raw_qml_0.cpp.obj	df9358fad202aee1
+3235	7602	8185065876634101	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/Equipment_qml.cpp.obj	2bf303cdff7fdce3
+3271	8392	8185065876999980	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/AssetsPage_qml.cpp.obj	ce85453f4fd7e4ad
+3253	8807	8185065876814766	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/components/Sidebar_qml.cpp.obj	e0ab0fb90fab16ac
+3310	8869	8185065877380012	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentMovesPage_qml.cpp.obj	73140ed2298a7375
+3290	9213	8185065877189984	CMakeFiles/sstudio.dir/build/windows/.rcc/qmlcache/sstudio_qml/desktop/EquipmentEventsPage_qml.cpp.obj	f472c66eb301ea65
+9213	10559	8185065936412169	SStudioCTV.exe	af43699064d0047

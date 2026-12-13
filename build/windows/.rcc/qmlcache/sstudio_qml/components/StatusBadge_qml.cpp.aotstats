@@ -1,0 +1,148 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 27,
+                        "durationMicroseconds": 151830,
+                        "errorMessage": "Cannot generate efficient code for call to untyped JavaScript function",
+                        "functionName": "text",
+                        "line": 8
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 33,
+                        "durationMicroseconds": 49990,
+                        "errorMessage": "",
+                        "functionName": "look",
+                        "line": 11
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 21,
+                        "durationMicroseconds": 467,
+                        "errorMessage": "",
+                        "functionName": "implicitHeight",
+                        "line": 25
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 20,
+                        "durationMicroseconds": 627,
+                        "errorMessage": "",
+                        "functionName": "implicitWidth",
+                        "line": 26
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 13,
+                        "durationMicroseconds": 319,
+                        "errorMessage": "",
+                        "functionName": "radius",
+                        "line": 27
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 12,
+                        "durationMicroseconds": 55,
+                        "errorMessage": "Cannot load property bg from (component in C:/8. QUAN LY CTV/qml/components/StatusBadge.qml)::look with type QVariant.",
+                        "functionName": "color",
+                        "line": 28
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 408,
+                        "errorMessage": "",
+                        "functionName": "spacing",
+                        "line": 33
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 27,
+                        "durationMicroseconds": 400,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 32
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 19,
+                        "durationMicroseconds": 92,
+                        "errorMessage": "Cannot load property icon from (component in C:/8. QUAN LY CTV/qml/components/StatusBadge.qml)::look with type QVariant.",
+                        "functionName": "name",
+                        "line": 35
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 19,
+                        "durationMicroseconds": 572,
+                        "errorMessage": "",
+                        "functionName": "size",
+                        "line": 36
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 20,
+                        "durationMicroseconds": 348,
+                        "errorMessage": "Cannot load property ic from (component in C:/8. QUAN LY CTV/qml/components/StatusBadge.qml)::look with type QVariant.",
+                        "functionName": "color",
+                        "line": 37
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 37,
+                        "durationMicroseconds": 634,
+                        "errorMessage": "",
+                        "functionName": "verticalCenter",
+                        "line": 39
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 19,
+                        "durationMicroseconds": 272,
+                        "errorMessage": "",
+                        "functionName": "text",
+                        "line": 42
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 20,
+                        "durationMicroseconds": 92,
+                        "errorMessage": "Cannot load property fg from (component in C:/8. QUAN LY CTV/qml/components/StatusBadge.qml)::look with type QVariant.",
+                        "functionName": "color",
+                        "line": 43
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 305,
+                        "errorMessage": "",
+                        "functionName": "pixelSize",
+                        "line": 44
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 26,
+                        "durationMicroseconds": 243,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 45
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 37,
+                        "durationMicroseconds": 325,
+                        "errorMessage": "",
+                        "functionName": "verticalCenter",
+                        "line": 46
+                    }
+                ],
+                "filepath": "C:/8. QUAN LY CTV/qml/components/StatusBadge.qml"
+            }
+        ],
+        "moduleId": "SStudio(sstudio)"
+    }
+]

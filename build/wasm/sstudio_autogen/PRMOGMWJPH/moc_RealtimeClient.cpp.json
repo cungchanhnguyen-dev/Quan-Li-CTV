@@ -1,0 +1,38 @@
+{
+    "classes": [
+        {
+            "className": "RealtimeClient",
+            "lineNumber": 10,
+            "object": true,
+            "qualifiedClassName": "RealtimeClient",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "connectedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "table",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "name": "tableChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "RealtimeClient.h",
+    "outputRevision": 68
+}

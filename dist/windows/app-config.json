@@ -1,0 +1,4 @@
+{
+    "supabaseUrl": "http://127.0.0.1:54321",
+    "supabaseAnonKey": "eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJyb2xlIjogImFub24iLCAiaXNzIjogInNzdHVkaW8tbG9jYWwiLCAiZXhwIjogMjExMTkwNDQ5OH0.xqmlCe-GSwCzsipjJvpqGrBr46Zt5tPbw4IYtRiMVQU"
+}

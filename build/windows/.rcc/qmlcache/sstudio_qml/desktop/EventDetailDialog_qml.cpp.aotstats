@@ -1,0 +1,516 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 34,
+                        "durationMicroseconds": 7858,
+                        "errorMessage": "",
+                        "functionName": "event",
+                        "line": 10
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 40,
+                        "durationMicroseconds": 1540,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "invitations",
+                        "line": 11
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 35,
+                        "durationMicroseconds": 143,
+                        "errorMessage": "Cannot load property id from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "open_",
+                        "line": 12
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 5,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Functions without type annotations won't be compiled",
+                        "functionName": "openFor",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 12,
+                        "durationMicroseconds": 50,
+                        "errorMessage": "Cannot load property name from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "title",
+                        "line": 19
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 15,
+                        "durationMicroseconds": 40,
+                        "errorMessage": "Cannot load property category from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "subtitle",
+                        "line": 20
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 374,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 24
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 43,
+                        "durationMicroseconds": 86,
+                        "errorMessage": "Cannot load property dateText from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "text",
+                        "line": 26
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 42,
+                        "durationMicroseconds": 57,
+                        "errorMessage": "Cannot load property venue from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "text",
+                        "line": 27
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 40,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "Cannot load property deadlineText from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "text",
+                        "line": 28
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 44,
+                        "durationMicroseconds": 56,
+                        "errorMessage": "Cannot load property positionsText from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "text",
+                        "line": 29
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 303,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 33
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 19,
+                        "durationMicroseconds": 53,
+                        "errorMessage": "Cannot load property accepted from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "accepted",
+                        "line": 34
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 19,
+                        "durationMicroseconds": 47,
+                        "errorMessage": "Cannot load property declined from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "declined",
+                        "line": 35
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 18,
+                        "durationMicroseconds": 45,
+                        "errorMessage": "Cannot load property pending from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "pending",
+                        "line": 36
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 15,
+                        "durationMicroseconds": 61,
+                        "errorMessage": "Cannot load property length from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::invitations with type QVariant.",
+                        "functionName": "text",
+                        "line": 40
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 25978,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 41
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 291,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 43
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 249,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 47
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 18,
+                        "durationMicroseconds": 71,
+                        "errorMessage": "Cannot load property length from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::invitations with type QVariant.",
+                        "functionName": "visible",
+                        "line": 49
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 274,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 57
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 20,
+                        "durationMicroseconds": 298,
+                        "errorMessage": "",
+                        "functionName": "model",
+                        "line": 60
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 48,
+                        "durationMicroseconds": 62,
+                        "errorMessage": "Cannot load property status from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "note",
+                        "line": 64
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 219,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 66
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 25,
+                        "durationMicroseconds": 17339,
+                        "errorMessage": "",
+                        "functionName": "height",
+                        "line": 67
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 360,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 69
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 31,
+                        "durationMicroseconds": 292,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 70
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 55,
+                        "durationMicroseconds": 75,
+                        "errorMessage": "Cannot load property fullName from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "name",
+                        "line": 72
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 95,
+                        "durationMicroseconds": 54,
+                        "errorMessage": "Cannot load property avatarUrl from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "source",
+                        "line": 72
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 28,
+                        "durationMicroseconds": 695,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 76
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 237,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 79
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 31,
+                        "durationMicroseconds": 63,
+                        "errorMessage": "Cannot load property fullName from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "text",
+                        "line": 80
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 285,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 81
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 211,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 84
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 38,
+                        "durationMicroseconds": 197,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 83
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 226,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 87
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 31,
+                        "durationMicroseconds": 81,
+                        "errorMessage": "Cannot load property position from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "text",
+                        "line": 88
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 280,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 90
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 191,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 92
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 32,
+                        "durationMicroseconds": 55,
+                        "errorMessage": "Cannot load property status from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "statusKey",
+                        "line": 100
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 36,
+                        "durationMicroseconds": 343,
+                        "errorMessage": "",
+                        "functionName": "right",
+                        "line": 96
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 288,
+                        "errorMessage": "",
+                        "functionName": "iconColor",
+                        "line": 110
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 30,
+                        "durationMicroseconds": 119,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "visible",
+                        "line": 111
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 32,
+                        "durationMicroseconds": 134,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "onClicked",
+                        "line": 112
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 36,
+                        "durationMicroseconds": 313,
+                        "errorMessage": "",
+                        "functionName": "right",
+                        "line": 104
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 30,
+                        "durationMicroseconds": 356,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 117
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 31,
+                        "durationMicroseconds": 66,
+                        "errorMessage": "Cannot load property status from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "name",
+                        "line": 122
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 32,
+                        "durationMicroseconds": 55,
+                        "errorMessage": "Cannot load property status from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "color",
+                        "line": 124
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 49,
+                        "durationMicroseconds": 313,
+                        "errorMessage": "",
+                        "functionName": "verticalCenter",
+                        "line": 125
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 390,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 128
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 31,
+                        "durationMicroseconds": 200,
+                        "errorMessage": "",
+                        "functionName": "text",
+                        "line": 129
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 32,
+                        "durationMicroseconds": 57,
+                        "errorMessage": "Cannot load property status from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "color",
+                        "line": 130
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 209,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 132
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 17,
+                        "durationMicroseconds": 154,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 141
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 195,
+                        "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 142
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 9,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Functions without type annotations won't be compiled",
+                        "functionName": "onActionFinished",
+                        "line": 143
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 182,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 174
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 24,
+                        "durationMicroseconds": 1031,
+                        "errorMessage": "Cannot generate efficient code for call to untyped JavaScript function",
+                        "functionName": "onClicked",
+                        "line": 177
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 22,
+                        "durationMicroseconds": 57,
+                        "errorMessage": "Cannot load property cancelled from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "visible",
+                        "line": 167
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 24,
+                        "durationMicroseconds": 854,
+                        "errorMessage": "Cannot generate efficient code for call to untyped JavaScript function",
+                        "functionName": "onClicked",
+                        "line": 171
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 214,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 158
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 24,
+                        "durationMicroseconds": 161,
+                        "errorMessage": "Cannot load property name from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "onClicked",
+                        "line": 162
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 24,
+                        "durationMicroseconds": 125,
+                        "errorMessage": "Cannot load property name from (component in C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml)::event with type QVariant.",
+                        "functionName": "onClicked",
+                        "line": 155
+                    }
+                ],
+                "filepath": "C:/8. QUAN LY CTV/qml/desktop/EventDetailDialog.qml"
+            }
+        ],
+        "moduleId": "SStudio(sstudio)"
+    }
+]

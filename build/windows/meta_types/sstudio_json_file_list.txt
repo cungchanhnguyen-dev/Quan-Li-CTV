@@ -1,0 +1,5 @@
+C:/8. QUAN LY CTV/build/windows/sstudio_autogen/include/../M4YTXQ7V2H/moc_CtvFilterModel.cpp.json
+C:/8. QUAN LY CTV/build/windows/sstudio_autogen/include/../M4YTXQ7V2H/moc_RecordListModel.cpp.json
+C:/8. QUAN LY CTV/build/windows/sstudio_autogen/include/../PRMOGMWJPH/moc_RealtimeClient.cpp.json
+C:/8. QUAN LY CTV/build/windows/sstudio_autogen/include/../PRMOGMWJPH/moc_SupabaseClient.cpp.json
+C:/8. QUAN LY CTV/build/windows/sstudio_autogen/include/../UVLADIE3JM/moc_Backend.cpp.json

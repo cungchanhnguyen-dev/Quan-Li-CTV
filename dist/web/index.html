@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- Trang vỏ của bản web Studio: hiện màn chờ trong lúc tải ứng dụng (WebAssembly) rồi nhường chỗ cho ứng dụng.
+     build-web.ps1 chép file này vào dist\web cùng SStudioCTV.js, SStudioCTV.wasm và qtloader.js. -->
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <!-- Tỉ lệ 1:1 giữa pixel CSS và pixel của ứng dụng trên điện thoại. -->
+    <meta name="viewport" content="width=device-width, height=device-height, user-scalable=0">
+    <meta name="theme-color" content="#f5f8fd">
+    <title>Studio - Quản lý cộng tác viên</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fe8'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+    <style>
+      html, body { padding: 0; margin: 0; overflow: hidden; height: 100%; background: #f5f8fd; }
+      #screen { width: 100%; height: 100%; }
+      #loading {
+        position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 14px; color: #101c3d; font-family: "Segoe UI", Roboto, Arial, sans-serif; text-align: center; padding: 24px;
+      }
+      #loading strong { font-size: 28px; letter-spacing: 0.5px; }
+      #status { font-size: 15px; color: #4b5874; line-height: 1.5; }
+      .spinner {
+        width: 34px; height: 34px; border-radius: 50%; border: 3px solid #d0d9e8; border-top-color: #2f5fe8;
+        animation: spin 0.9s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body onload="init()">
+    <div id="loading">
+      <strong>Studio</strong>
+      <div class="spinner" id="spinner"></div>
+      <div id="status">Đang tải ứng dụng...</div>
+      <noscript>Trình duyệt đang tắt JavaScript. Hãy bật JavaScript để dùng ứng dụng.</noscript>
+    </div>
+    <div id="screen" style="display: none"></div>
+
+    <script>
+      async function init() {
+        const loading = document.querySelector('#loading');
+        const screen = document.querySelector('#screen');
+        const stop = message => {
+          screen.style.display = 'none';
+          loading.style.display = 'flex';
+          document.querySelector('#spinner').style.display = 'none';
+          document.querySelector('#status').textContent = message;
+        };
+        try {
+          await qtLoad({
+            // Gắn mã bản build vào tên file ứng dụng để trình duyệt không dùng lại bản cũ trong bộ nhớ đệm.
+            locateFile: name => name + '?v=20261209151436',
+            qt: {
+              onLoaded: () => { loading.style.display = 'none'; screen.style.display = 'block'; },
+              onExit: () => stop('Ứng dụng đã dừng. Hãy tải lại trang để mở lại.'),
+              entryFunction: window.sstudio_entry,
+              containerElements: [screen],
+            }
+          });
+        } catch (error) {
+          console.error(error);
+          stop('Không tải được ứng dụng. Kiểm tra kết nối mạng rồi tải lại trang. '
+               + 'Nếu vẫn lỗi, hãy dùng bản mới của Chrome, Edge, Firefox hoặc Safari.');
+        }
+      }
+    </script>
+    <!-- build-web.ps1 thay 20261209151436 bằng thời điểm build. -->
+    <script src="SStudioCTV.js?v=20261209151436"></script>
+    <script src="qtloader.js?v=20261209151436"></script>
+  </body>
+</html>

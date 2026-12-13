@@ -1,0 +1,16 @@
+-rootPath
+C:/8. QUAN LY CTV
+-cmake-output
+-output-file
+C:/8. QUAN LY CTV/build/wasm/.qt/qml_imports/sstudio_conf.cmake
+-importPath
+C:/8. QUAN LY CTV/build/wasm/SStudio
+-importPath
+C:/8. QUAN LY CTV/build/wasm
+-importPath
+C:/Qt/6.8.3/wasm_singlethread/qml
+-qrcFiles
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/qmake_SStudio.qrc
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/sstudio_raw_qml_0.qrc
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/sstudio_raw_qml_0_extra_qmldirs.qrc
+C:/8. QUAN LY CTV/build/wasm/.qt/rcc/appconfig.qrc

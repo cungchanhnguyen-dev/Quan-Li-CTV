@@ -1,0 +1,12 @@
+-I
+C:/8. QUAN LY CTV/build/windows
+-I
+C:/Qt/6.8.3/mingw_64/qml
+--resource
+C:/8. QUAN LY CTV/build/windows/.qt/rcc/qmake_SStudio.qrc
+--resource
+C:/8. QUAN LY CTV/build/windows/.qt/rcc/sstudio_raw_qml_0.qrc
+--resource
+C:/8. QUAN LY CTV/build/windows/.qt/rcc/sstudio_raw_qml_0_extra_qmldirs.qrc
+--module
+SStudio

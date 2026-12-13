@@ -1,0 +1,66 @@
+module SStudio
+typeinfo sstudio.qmltypes
+prefer :/qt/qml/SStudio/
+Main 1.0 qml/Main.qml
+singleton Theme 1.0 qml/Theme.qml
+singleton Equipment 1.0 qml/Equipment.qml
+LoginPage 1.0 qml/LoginPage.qml
+singleton Icons 1.0 qml/components/Icons.qml
+Icon 1.0 qml/components/Icon.qml
+AppBackground 1.0 qml/components/AppBackground.qml
+GlassPanel 1.0 qml/components/GlassPanel.qml
+Logo 1.0 qml/components/Logo.qml
+Avatar 1.0 qml/components/Avatar.qml
+AppButton 1.0 qml/components/AppButton.qml
+IconButton 1.0 qml/components/IconButton.qml
+AppTextField 1.0 qml/components/AppTextField.qml
+ComboField 1.0 qml/components/ComboField.qml
+DateField 1.0 qml/components/DateField.qml
+SelectField 1.0 qml/components/SelectField.qml
+StatusBadge 1.0 qml/components/StatusBadge.qml
+StatCard 1.0 qml/components/StatCard.qml
+ResponseBar 1.0 qml/components/ResponseBar.qml
+EventCover 1.0 qml/components/EventCover.qml
+EventCard 1.0 qml/components/EventCard.qml
+CtvTable 1.0 qml/components/CtvTable.qml
+Sidebar 1.0 qml/components/Sidebar.qml
+InvitationCard 1.0 qml/components/InvitationCard.qml
+BottomNavigation 1.0 qml/components/BottomNavigation.qml
+ModalDialog 1.0 qml/components/ModalDialog.qml
+ConfirmDialog 1.0 qml/components/ConfirmDialog.qml
+PopupMenu 1.0 qml/components/PopupMenu.qml
+StateView 1.0 qml/components/StateView.qml
+Toast 1.0 qml/components/Toast.qml
+NotificationList 1.0 qml/components/NotificationList.qml
+InfoRow 1.0 qml/components/InfoRow.qml
+DataTable 1.0 qml/components/DataTable.qml
+ListPanel 1.0 qml/components/ListPanel.qml
+ChangePasswordDialog 1.0 qml/components/ChangePasswordDialog.qml
+ManagerShell 1.0 qml/desktop/ManagerShell.qml
+PageHeader 1.0 qml/desktop/PageHeader.qml
+CtvManagePage 1.0 qml/desktop/CtvManagePage.qml
+OverviewPage 1.0 qml/desktop/OverviewPage.qml
+SchedulePage 1.0 qml/desktop/SchedulePage.qml
+EventsPage 1.0 qml/desktop/EventsPage.qml
+JobsPage 1.0 qml/desktop/JobsPage.qml
+ReportsPage 1.0 qml/desktop/ReportsPage.qml
+SettingsPage 1.0 qml/desktop/SettingsPage.qml
+CtvFormDialog 1.0 qml/desktop/CtvFormDialog.qml
+CtvDetailDialog 1.0 qml/desktop/CtvDetailDialog.qml
+PositionFormDialog 1.0 qml/desktop/PositionFormDialog.qml
+EventFormDialog 1.0 qml/desktop/EventFormDialog.qml
+InviteDialog 1.0 qml/desktop/InviteDialog.qml
+EventDetailDialog 1.0 qml/desktop/EventDetailDialog.qml
+RecordFormDialog 1.0 qml/desktop/RecordFormDialog.qml
+AssetsPage 1.0 qml/desktop/AssetsPage.qml
+EquipmentEventsPage 1.0 qml/desktop/EquipmentEventsPage.qml
+EquipmentHoldDialog 1.0 qml/desktop/EquipmentHoldDialog.qml
+EquipmentMovesPage 1.0 qml/desktop/EquipmentMovesPage.qml
+EquipmentChecksPage 1.0 qml/desktop/EquipmentChecksPage.qml
+CtvShell 1.0 qml/mobile/CtvShell.qml
+HomePage 1.0 qml/mobile/HomePage.qml
+MySchedulePage 1.0 qml/mobile/MySchedulePage.qml
+MyJobsPage 1.0 qml/mobile/MyJobsPage.qml
+AccountPage 1.0 qml/mobile/AccountPage.qml
+InvitationDetail 1.0 qml/mobile/InvitationDetail.qml
+

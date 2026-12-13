@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/config">
+    <file alias="app-config.json">C:/8. QUAN LY CTV/dev/local-backend/.data/app-config.json</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,948 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 23,
+                        "durationMicroseconds": 627,
+                        "errorMessage": "",
+                        "functionName": "row",
+                        "line": 8
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 26,
+                        "durationMicroseconds": 237,
+                        "errorMessage": "",
+                        "functionName": "detail",
+                        "line": 9
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 186,
+                        "errorMessage": "",
+                        "functionName": "documents",
+                        "line": 13
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 39,
+                        "durationMicroseconds": 225,
+                        "errorMessage": "Cannot load property idNumber from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "hasDetail",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 5,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Functions without type annotations won't be compiled",
+                        "functionName": "openFor",
+                        "line": 19
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 5,
+                        "durationMicroseconds": 317,
+                        "errorMessage": "Cannot load property fullName from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "startEdit",
+                        "line": 25
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 5,
+                        "durationMicroseconds": 1069,
+                        "errorMessage": "function without return type annotation returns QVariantMap. This may prevent proper compilation to Cpp.",
+                        "functionName": "detailForm",
+                        "line": 44
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 5,
+                        "durationMicroseconds": 113,
+                        "errorMessage": "Instruction \"generate_StoreLocal\" not implemented",
+                        "functionName": "save",
+                        "line": 54
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 5,
+                        "durationMicroseconds": 115,
+                        "errorMessage": "Cannot load property id from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "load",
+                        "line": 68
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 15,
+                        "durationMicroseconds": 652,
+                        "errorMessage": "",
+                        "functionName": "onClosed",
+                        "line": 75
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 12,
+                        "durationMicroseconds": 42,
+                        "errorMessage": "Cannot load property fullName from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "title",
+                        "line": 82
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 15,
+                        "durationMicroseconds": 44,
+                        "errorMessage": "Cannot load property partnerType from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "subtitle",
+                        "line": 83
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 17,
+                        "durationMicroseconds": 201,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 87
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 1266,
+                        "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 88
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 9,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Functions without type annotations won't be compiled",
+                        "functionName": "onCtvDetailLoaded",
+                        "line": 89
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 9,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Functions without type annotations won't be compiled",
+                        "functionName": "onCtvDocumentReady",
+                        "line": 96
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 9,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Functions without type annotations won't be compiled",
+                        "functionName": "onActionFinished",
+                        "line": 103
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 9,
+                        "durationMicroseconds": 543,
+                        "errorMessage": "Cannot load property id from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "onDataChanged",
+                        "line": 119
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 43779,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 131
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 496,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 133
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 30,
+                        "durationMicroseconds": 229,
+                        "errorMessage": "",
+                        "functionName": "capitalization",
+                        "line": 134
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 16,
+                        "durationMicroseconds": 366,
+                        "errorMessage": "Cannot load property spacing from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::parent with type QQuickItem.",
+                        "functionName": "width",
+                        "line": 142
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 22,
+                        "durationMicroseconds": 139,
+                        "errorMessage": "Cannot load property label from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::parent with type QQuickItem.",
+                        "functionName": "text",
+                        "line": 144
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 43,
+                        "durationMicroseconds": 360,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 144
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 20,
+                        "durationMicroseconds": 387,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 146
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 19,
+                        "durationMicroseconds": 184,
+                        "errorMessage": "Cannot load property value from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::parent with type QQuickItem.",
+                        "functionName": "text",
+                        "line": 147
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 23,
+                        "durationMicroseconds": 385,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 150
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 20,
+                        "durationMicroseconds": 411,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 151
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 314,
+                        "errorMessage": "",
+                        "functionName": "selectionColor",
+                        "line": 153
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 302,
+                        "errorMessage": "",
+                        "functionName": "selectedTextColor",
+                        "line": 154
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 16,
+                        "durationMicroseconds": 378,
+                        "errorMessage": "Cannot load property spacing from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::parent with type QQuickItem.",
+                        "functionName": "width",
+                        "line": 161
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 315,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 167
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 460,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 168
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 67,
+                        "durationMicroseconds": 112,
+                        "errorMessage": "Cannot load property email from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "value",
+                        "line": 170
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 81,
+                        "durationMicroseconds": 60,
+                        "errorMessage": "Cannot load property hasLogin from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "value",
+                        "line": 171
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 48,
+                        "durationMicroseconds": 52,
+                        "errorMessage": "Cannot load property phone from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "value",
+                        "line": 172
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 42,
+                        "durationMicroseconds": 52,
+                        "errorMessage": "Cannot load property specialty from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "value",
+                        "line": 173
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 225,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 176
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 263,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 177
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 2259,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 186
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 1326,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 188
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 15,
+                        "durationMicroseconds": 718,
+                        "errorMessage": "",
+                        "functionName": "kind",
+                        "line": 190
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 15,
+                        "durationMicroseconds": 1120,
+                        "errorMessage": "",
+                        "functionName": "icon",
+                        "line": 191
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 1046,
+                        "errorMessage": "",
+                        "functionName": "title",
+                        "line": 192
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 4323,
+                        "errorMessage": "",
+                        "functionName": "message",
+                        "line": 193
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 21,
+                        "durationMicroseconds": 672,
+                        "errorMessage": "",
+                        "functionName": "actionText",
+                        "line": 194
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 19,
+                        "durationMicroseconds": 339,
+                        "errorMessage": "",
+                        "functionName": "onAction",
+                        "line": 195
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 615,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 198
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 267,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 200
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 261,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 201
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 491,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 212
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 259,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 213
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 44,
+                        "durationMicroseconds": 5410,
+                        "errorMessage": "Cannot load property fullName from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::row with type QVariant.",
+                        "functionName": "value",
+                        "line": 215
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 48,
+                        "durationMicroseconds": 88,
+                        "errorMessage": "Cannot load property englishName from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 216
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 72,
+                        "durationMicroseconds": 75,
+                        "errorMessage": "Cannot load property idNumber from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 217
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 45,
+                        "durationMicroseconds": 57,
+                        "errorMessage": "Cannot load property taxCode from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 218
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 26,
+                        "durationMicroseconds": 382,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 219
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 93,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "Cannot load property idIssueInfo from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 219
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 54,
+                        "durationMicroseconds": 50,
+                        "errorMessage": "Cannot load property address from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 220
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 63,
+                        "durationMicroseconds": 49,
+                        "errorMessage": "Cannot load property mailingAddress from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 221
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 56,
+                        "durationMicroseconds": 48,
+                        "errorMessage": "Cannot load property vendorLink from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 222
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 466,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 225
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 206,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 227
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 228,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 228
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 467,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 236
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 2854,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 237
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 48,
+                        "durationMicroseconds": 95,
+                        "errorMessage": "Cannot load property bankAccountName from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 239
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 79,
+                        "durationMicroseconds": 473,
+                        "errorMessage": "Cannot load property bankAccountNumber from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 240
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 44,
+                        "durationMicroseconds": 60,
+                        "errorMessage": "Cannot load property bankName from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 241
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 44,
+                        "durationMicroseconds": 53,
+                        "errorMessage": "Cannot load property bankBranch from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::detail with type QVariant.",
+                        "functionName": "value",
+                        "line": 242
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 260,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 245
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 214,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 248
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 238,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 249
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 20,
+                        "durationMicroseconds": 3753,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "model",
+                        "line": 252
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 48,
+                        "durationMicroseconds": 140,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "link",
+                        "line": 257
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 50,
+                        "durationMicroseconds": 62,
+                        "errorMessage": "Cannot load property side from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "expected",
+                        "line": 258
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 24,
+                        "durationMicroseconds": 73,
+                        "errorMessage": "Cannot access value for name photos",
+                        "functionName": "width",
+                        "line": 259
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 30,
+                        "durationMicroseconds": 162,
+                        "errorMessage": "Cannot load property label from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "text",
+                        "line": 261
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 59,
+                        "durationMicroseconds": 832,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 261
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 28,
+                        "durationMicroseconds": 286,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 263
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 29,
+                        "durationMicroseconds": 654,
+                        "errorMessage": "",
+                        "functionName": "height",
+                        "line": 264
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 28,
+                        "durationMicroseconds": 318,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 266
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 35,
+                        "durationMicroseconds": 18926,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 267
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 37,
+                        "durationMicroseconds": 218,
+                        "errorMessage": "Cannot load property side from (component in C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml)::modelData with type QVariant.",
+                        "functionName": "objectName",
+                        "line": 270
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 33,
+                        "durationMicroseconds": 1807,
+                        "errorMessage": "",
+                        "functionName": "source",
+                        "line": 273
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 35,
+                        "durationMicroseconds": 272,
+                        "errorMessage": "",
+                        "functionName": "fillMode",
+                        "line": 274
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 39,
+                        "durationMicroseconds": 164,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 271
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 34,
+                        "durationMicroseconds": 443,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 280
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 31,
+                        "durationMicroseconds": 1431,
+                        "errorMessage": "",
+                        "functionName": "text",
+                        "line": 281
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 310,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 283
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 43,
+                        "durationMicroseconds": 1235,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 279
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 34,
+                        "durationMicroseconds": 463,
+                        "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 288
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 38,
+                        "durationMicroseconds": 229,
+                        "errorMessage": "",
+                        "functionName": "cursorShape",
+                        "line": 289
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 36,
+                        "durationMicroseconds": 104,
+                        "errorMessage": "Cannot access value for name viewer",
+                        "functionName": "onClicked",
+                        "line": 290
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 39,
+                        "durationMicroseconds": 179,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 287
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 18,
+                        "durationMicroseconds": 602,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 300
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 316,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 302
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 17,
+                        "durationMicroseconds": 203,
+                        "errorMessage": "",
+                        "functionName": "parent",
+                        "line": 311
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 27,
+                        "durationMicroseconds": 518,
+                        "errorMessage": "",
+                        "functionName": "onVisibleChanged",
+                        "line": 315
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 23,
+                        "durationMicroseconds": 182,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 312
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 50,
+                        "durationMicroseconds": 732,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 316
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 35,
+                        "durationMicroseconds": 177,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 316
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 23,
+                        "durationMicroseconds": 281,
+                        "errorMessage": "",
+                        "functionName": "fillMode",
+                        "line": 321
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 27,
+                        "durationMicroseconds": 206,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 319
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 371,
+                        "errorMessage": "",
+                        "functionName": "onClicked",
+                        "line": 327
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 209,
+                        "errorMessage": "",
+                        "functionName": "onWheel",
+                        "line": 328
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 125,
+                        "errorMessage": "",
+                        "functionName": "onWheel",
+                        "line": 328
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 27,
+                        "durationMicroseconds": 142,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 326
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 247,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 350
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 19,
+                        "durationMicroseconds": 214,
+                        "errorMessage": "",
+                        "functionName": "busy",
+                        "line": 353
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 317,
+                        "errorMessage": "",
+                        "functionName": "onClicked",
+                        "line": 354
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 203,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 343
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 512,
+                        "errorMessage": "",
+                        "functionName": "onClicked",
+                        "line": 346
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 22,
+                        "durationMicroseconds": 822,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 336
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 506,
+                        "errorMessage": "",
+                        "functionName": "onClicked",
+                        "line": 339
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 57,
+                        "durationMicroseconds": 477,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 333
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 114,
+                        "durationMicroseconds": 294,
+                        "errorMessage": "",
+                        "functionName": "onClicked",
+                        "line": 333
+                    }
+                ],
+                "filepath": "C:/8. QUAN LY CTV/qml/desktop/CtvDetailDialog.qml"
+            }
+        ],
+        "moduleId": "SStudio(sstudio)"
+    }
+]

@@ -1,0 +1,32 @@
+{
+    "classes": [
+        {
+            "className": "SupabaseClient",
+            "lineNumber": 13,
+            "object": true,
+            "qualifiedClassName": "SupabaseClient",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "tokenRefreshed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "name": "sessionExpired",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "SupabaseClient.h",
+    "outputRevision": 68
+}

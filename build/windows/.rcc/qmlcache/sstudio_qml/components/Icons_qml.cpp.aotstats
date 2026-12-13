@@ -1,0 +1,20 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 34,
+                        "durationMicroseconds": 32662,
+                        "errorMessage": "",
+                        "functionName": "paths",
+                        "line": 6
+                    }
+                ],
+                "filepath": "C:/8. QUAN LY CTV/qml/components/Icons.qml"
+            }
+        ],
+        "moduleId": "SStudio(sstudio)"
+    }
+]

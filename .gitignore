@@ -1,7 +1,3 @@
-# Thư mục build
-/build*/
-/dist/
-
 # Cấu hình thật (URL + anon key của từng môi trường) - không commit
 /config/app-config.json
 

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/SStudio">
+    <file alias="qmldir">C:/8. QUAN LY CTV/build/wasm/SStudio/qmldir</file>
+  </qresource>
+</RCC>
+

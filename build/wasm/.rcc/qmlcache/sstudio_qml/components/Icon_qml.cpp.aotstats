@@ -1,0 +1,108 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 27,
+                        "durationMicroseconds": 113332,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 10
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 20,
+                        "durationMicroseconds": 229,
+                        "errorMessage": "",
+                        "functionName": "implicitWidth",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 21,
+                        "durationMicroseconds": 169,
+                        "errorMessage": "",
+                        "functionName": "implicitHeight",
+                        "line": 15
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 16,
+                        "durationMicroseconds": 71089,
+                        "errorMessage": "",
+                        "functionName": "scale",
+                        "line": 20
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 26,
+                        "durationMicroseconds": 326,
+                        "errorMessage": "",
+                        "functionName": "transformOrigin",
+                        "line": 21
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 32,
+                        "durationMicroseconds": 294,
+                        "errorMessage": "",
+                        "functionName": "preferredRendererType",
+                        "line": 22
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 26,
+                        "durationMicroseconds": 468,
+                        "errorMessage": "",
+                        "functionName": "strokeColor",
+                        "line": 25
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 26,
+                        "durationMicroseconds": 259,
+                        "errorMessage": "",
+                        "functionName": "strokeWidth",
+                        "line": 26
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 1831,
+                        "errorMessage": "",
+                        "functionName": "fillColor",
+                        "line": 27
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 23,
+                        "durationMicroseconds": 364,
+                        "errorMessage": "",
+                        "functionName": "capStyle",
+                        "line": 28
+                    },
+                    {
+                        "codegenSuccessfull": true,
+                        "column": 24,
+                        "durationMicroseconds": 273,
+                        "errorMessage": "",
+                        "functionName": "joinStyle",
+                        "line": 29
+                    },
+                    {
+                        "codegenSuccessfull": false,
+                        "column": 29,
+                        "durationMicroseconds": 63162,
+                        "errorMessage": "Cannot generate efficient code for LoadElement with non-list base type Icons::paths with type QVariant (stored as QJSValue)",
+                        "functionName": "path",
+                        "line": 30
+                    }
+                ],
+                "filepath": "C:/8. QUAN LY CTV/qml/components/Icon.qml"
+            }
+        ],
+        "moduleId": "SStudio(sstudio)"
+    }
+]
