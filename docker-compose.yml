@@ -1,18 +1,32 @@
 # Chạy backend của Studio CTV trên máy chủ riêng: PostgreSQL + backend Python. Nginx (cài sẵn trên máy chủ) phục vụ
 # dist/web và chuyển các đường dẫn API tới cổng 54321 của backend - xem deploy/nginx-sstudio.conf và DEPLOY.md.
 #
-#   sh deploy/setup.sh http://IP-HOAC-TEN-MIEN     # tự ghi .env + cấu hình Nginx rồi chạy "docker compose up -d --build"
+#   docker compose up -d --build        # KHÔNG cần file .env hay cấu hình nào khác
 #
-# Dữ liệu nằm trong ./server-data (không đưa lên git): postgres = cơ sở dữ liệu, backend = ảnh tải lên + khóa ký JWT.
+# Dữ liệu nằm trong ./server-data (không đưa lên git):
+#   postgres = cơ sở dữ liệu, backend = ảnh tải lên + khóa ký JWT, secrets = mật khẩu PostgreSQL tự sinh ở lần chạy đầu.
 services:
   db:
     image: postgres:16
     restart: unless-stopped
+    # Mật khẩu PostgreSQL được sinh ngẫu nhiên ở lần chạy đầu và lưu trong server-data/secrets, nên không cần .env và
+    # không có mật khẩu nào nằm trong repo. File pgpass là bản cho backend đọc (định dạng của libpq).
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        umask 077
+        if [ ! -s /secrets/db-password ]; then
+          head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \n' > /secrets/db-password
+        fi
+        export POSTGRES_PASSWORD="$$(cat /secrets/db-password)"
+        printf 'db:5432:*:postgres:%s\n' "$$POSTGRES_PASSWORD" > /secrets/pgpass
+        exec docker-entrypoint.sh postgres
     environment:
       POSTGRES_DB: sstudio
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Chua dat POSTGRES_PASSWORD trong file .env}
     volumes:
       - ./server-data/postgres:/var/lib/postgresql/data
+      - ./server-data/secrets:/secrets
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d sstudio"]
       interval: 5s
@@ -29,11 +43,11 @@ services:
         condition: service_healthy
     environment:
       DATABASE_URL: postgresql://postgres@db:5432/sstudio
-      PGPASSWORD: ${POSTGRES_PASSWORD}
+      PGPASSFILE: /secrets/pgpass
       SSTUDIO_DATA: /data
-      SSTUDIO_PUBLIC_URL: ${PUBLIC_URL:-}
     volumes:
       - ./server-data/backend:/data
+      - ./server-data/secrets:/secrets:ro
     ports:
       # Chỉ mở cho chính máy chủ; người dùng đi qua Nginx.
       - "127.0.0.1:54321:54321"

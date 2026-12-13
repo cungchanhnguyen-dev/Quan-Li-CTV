@@ -19,7 +19,8 @@ Dùng:
 Trên máy chủ (docker-compose.yml) đặt thêm biến môi trường:
     DATABASE_URL        dùng PostgreSQL riêng thay cho PostgreSQL nhúng
     SSTUDIO_DATA        thư mục lưu ảnh tải lên, khóa ký JWT, hộp thư thử (mặc định: .data cạnh file này)
-    SSTUDIO_PUBLIC_URL  địa chỉ người dùng mở trang, ví dụ https://ctv.cong-ty.vn (dùng cho liên kết trong thư mời)
+    SSTUDIO_PUBLIC_URL  (không bắt buộc) địa chỉ người dùng mở trang, dùng cho liên kết trong thư mời;
+                        để trống thì lấy theo địa chỉ mà quản lý đang mở lúc gửi lời mời
 """
 import argparse
 import base64
@@ -355,7 +356,10 @@ class LocalBackend:
             with self.conn.transaction(), self.conn.cursor() as cur:
                 cur.execute(sql.SQL("set local role {}").format(sql.Identifier(claims.get("role", "anon"))))
                 cur.execute("select set_config('request.jwt.claims', %s, true)", (json.dumps(claims),))
-                cur.execute("select public.prepare_invitation_emails(%s::uuid[], %s)", (ids, self.respond_url))
+                # Liên kết phản hồi trong thư: theo địa chỉ đã đặt (SSTUDIO_PUBLIC_URL), không thì theo đúng địa chỉ
+                # mà quản lý đang mở trang (Nginx chuyển tiếp qua Host và X-Forwarded-Proto).
+                site = self.public_url or f"{request.headers.get('X-Forwarded-Proto', request.scheme)}://{request.host}"
+                cur.execute("select public.prepare_invitation_emails(%s::uuid[], %s)", (ids, site + "/app/respond.html"))
                 for mail in cur.fetchone()[0]:
                     if not mail["to"]:
                         no_email += 1
@@ -664,7 +668,7 @@ def main():
     app.router.add_post("/rest/v1/rpc/{function}", backend.rpc)
     app.router.add_route("*", "/rest/v1/{table}", backend.rest)
     # Liên kết trong thư mời trỏ tới trang phản hồi của bản web (web/respond.html, do build-web.ps1 chép vào dist/web).
-    backend.respond_url = f"{public_url}/app/respond.html"
+    backend.public_url = args.public_url.rstrip("/")
 
     async def runtime_config(request):
         """Cấu hình bản web đọc lúc mở trang. Địa chỉ để trống = cùng địa chỉ với trang, nên một bản build chạy ở mọi máy chủ."""

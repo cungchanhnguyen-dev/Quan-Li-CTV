@@ -12,8 +12,8 @@ Trình duyệt ──> Nginx (cổng 80/443)
 - **Không cần build lại bản web trên máy chủ.** `dist/web` trong repo chạy được ở mọi địa chỉ: lúc mở trang nó hỏi
   máy chủ `/app/respond-config.js` để lấy khóa, và gọi API ở chính địa chỉ đang mở.
 - **Không cần Supabase.** Backend là `dev/local-backend/server.py` chạy trong Docker, nối tới PostgreSQL riêng.
-- Dữ liệu của máy chủ nằm trong `server-data/` (cơ sở dữ liệu, ảnh tải lên, khóa ký phiên đăng nhập). Thư mục này,
-  file `.env` và các file sao lưu **không được đưa lên git**.
+- Dữ liệu của máy chủ nằm trong `server-data/` (cơ sở dữ liệu, ảnh tải lên, khóa ký phiên đăng nhập, mật khẩu
+  PostgreSQL tự sinh). Thư mục này và các file sao lưu **không được đưa lên git**.
 
 ## 1. Yêu cầu
 
@@ -22,9 +22,9 @@ Trình duyệt ──> Nginx (cổng 80/443)
 - Quyền ghi vào thư mục project (ví dụ `/www/wwwroot/Chanh`).
 - Máy chủ tải được image `postgres:16`, `python:3.12-slim` và gói Python từ PyPI.
 
-## 2. Tạo cấu hình production và chạy backend
+## 2. Chạy backend
 
-**Cấu hình production được tạo ngay trên máy chủ bằng một lệnh**, không lấy từ Supabase và không nằm trong repo:
+**Không cần file `.env`, không cần cấu hình Supabase, không cần điền gì.** Một lệnh:
 
 ```sh
 cd /www/wwwroot/Chanh              # thư mục project trên máy chủ
@@ -32,19 +32,17 @@ git pull                           # hoặc git clone https://github.com/cungcha
 sh deploy/setup.sh https://ctv.cong-ty.vn        # địa chỉ người dùng sẽ gõ; chưa có tên miền thì http://IP[:CỔNG]
 ```
 
-`deploy/setup.sh` làm ba việc (chạy lại bao nhiêu lần cũng được, dữ liệu không bị đụng tới):
+`deploy/setup.sh` (chạy lại bao nhiêu lần cũng được, dữ liệu không bị đụng tới):
 
-1. Ghi `.env`: mật khẩu PostgreSQL sinh ngẫu nhiên (đã có thì giữ nguyên) và `PUBLIC_URL`.
+1. Chạy `docker compose up -d --build` rồi chờ backend trả lời ở `127.0.0.1:54321`. Lần đầu, container PostgreSQL tự
+   sinh mật khẩu ngẫu nhiên vào `server-data/secrets/` và backend tự tạo toàn bộ bảng từ `supabase/migrations`.
 2. Ghi `server-data/nginx-sstudio.conf`: cấu hình Nginx đã điền sẵn tên miền, cổng và đường dẫn `dist/web` của máy này.
-3. Chạy `docker compose up -d --build` rồi chờ backend trả lời ở `127.0.0.1:54321`. Lần đầu backend tự tạo toàn bộ
-   bảng từ `supabase/migrations`.
+   Không truyền địa chỉ thì Nginx nghe cổng 80 cho mọi tên miền / IP trỏ về máy.
+
+Chỉ cần backend (không tạo cấu hình Nginx) thì chạy thẳng `docker compose up -d --build`.
 
 Những chỗ ghi `127.0.0.1:54321` trong `dist/`, `build/` là cấu hình dự phòng của bản thử trên máy lập trình, **không
 cần sửa**: trên máy chủ, bản web lấy cấu hình thật từ backend tại `/app/respond-config.js` mỗi lần mở trang.
-
-Muốn làm tay thay cho kịch bản: chép `.env.example` thành `.env`, điền `POSTGRES_PASSWORD` (ví dụ
-`openssl rand -hex 24`) và `PUBLIC_URL`, rồi `docker compose up -d --build`.
-
 ## 3. Cấu hình Nginx
 
 Bước này cần quyền root. Chép file kịch bản vừa tạo vào thư mục cấu hình của Nginx rồi nạp lại:
@@ -71,7 +69,7 @@ curl -s -o /dev/null -w "%{http_code}\n" http://DIA-CHI/rest/v1/profiles   # 401
 Nếu dòng thứ ba ra địa chỉ `127.0.0.1` thì Nginx đang trả file tĩnh trong `dist/web`: khối
 `location = /app/respond-config.js` chưa có hiệu lực (thường do một khối `location ~ \.js$` có sẵn của panel).
 
-Mở ra Internet thì bật HTTPS cho site (panel hoặc certbot) và chạy lại `sh deploy/setup.sh https://...`.
+Mở ra Internet thì bật HTTPS cho site (panel hoặc certbot).
 
 ## 4. Đưa dữ liệu vào
 
@@ -121,7 +119,7 @@ docker compose exec -T db pg_dump -U postgres --clean --if-exists sstudio > sstu
 tar czf sstudio-anh-$(date +%F).tar.gz -C server-data/backend storage
 ```
 
-Giữ thêm `server-data/backend/jwt-secret.txt` nếu muốn phiên đăng nhập không bị đăng xuất khi dựng lại máy chủ.
+Giữ thêm `server-data/secrets/` (mật khẩu PostgreSQL) và `server-data/backend/jwt-secret.txt` nếu muốn phiên đăng nhập không bị đăng xuất khi dựng lại máy chủ.
 
 ## 7. Giới hạn cần biết
 
@@ -134,5 +132,5 @@ Giữ thêm `server-data/backend/jwt-secret.txt` nếu muốn phiên đăng nh�
   tới CTV. Trang xem hộp thư thử `/outbox` không mở qua Nginx.
 - Ai cũng mở được trang **Đăng ký**; tài khoản tự đăng ký là CTV chưa kích hoạt và không đăng nhập được cho tới khi
   quản lý duyệt.
-- Mật khẩu PostgreSQL chỉ có hiệu lực ở lần tạo cơ sở dữ liệu đầu tiên. Đổi `POSTGRES_PASSWORD` sau đó thì phải đổi cả
-  trong PostgreSQL (`alter user postgres password '...'`).
+- Mật khẩu PostgreSQL nằm trong `server-data/secrets/` và chỉ có hiệu lực ở lần tạo cơ sở dữ liệu đầu tiên: đừng xóa hay
+  sửa thư mục đó khi `server-data/postgres` còn dữ liệu, nếu không backend không nối được cơ sở dữ liệu.

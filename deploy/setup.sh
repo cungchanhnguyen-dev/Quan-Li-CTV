@@ -1,42 +1,31 @@
 #!/bin/sh
-# Tạo CẤU HÌNH PRODUCTION ngay trên máy chủ rồi chạy backend. Không cần Supabase, không cần build lại bản web.
+# Chạy Studio CTV trên máy chủ: không cần file .env, không cần Supabase, không cần build lại bản web.
 #
-#   sh deploy/setup.sh http://IP-HOAC-TEN-MIEN[:CONG]        ví dụ: sh deploy/setup.sh https://ctv.cong-ty.vn
+#   sh deploy/setup.sh                                  # Nginx nghe cổng 80 cho mọi tên miền / IP trỏ về máy này
+#   sh deploy/setup.sh https://ctv.cong-ty.vn           # hoặc http://IP:CỔNG - điền sẵn tên miền và cổng cho Nginx
 #
 # Chạy ở máy chủ, bằng user có quyền Docker (root hoặc thuộc nhóm docker) và quyền ghi vào thư mục project. Kịch bản:
-#   1. ghi .env                             mật khẩu PostgreSQL sinh ngẫu nhiên (giữ nguyên nếu đã có) + địa chỉ trang
+#   1. docker compose up -d --build         PostgreSQL + backend Python (mật khẩu PostgreSQL tự sinh ở lần chạy đầu)
 #   2. ghi server-data/nginx-sstudio.conf   cấu hình Nginx đã điền sẵn tên miền, cổng và đường dẫn dist/web
-#   3. docker compose up -d --build         PostgreSQL + backend Python, rồi chờ backend trả lời
 # Chạy lại bao nhiêu lần cũng được; dữ liệu trong server-data/ không bị đụng tới.
 set -e
 cd "$(dirname "$0")/.."
 
 URL="${1%/}"
-case "$URL" in
-    http://?*|https://?*) ;;
-    *) echo "Dung: sh deploy/setup.sh http://IP-HOAC-TEN-MIEN[:CONG]"; exit 1 ;;
-esac
-HOSTPORT="${URL#*://}"
-HOST="${HOSTPORT%%:*}"
+HOST="_"
 PORT=80
-case "$HOSTPORT" in *:*) PORT="${HOSTPORT##*:}" ;; esac
+if [ -n "$URL" ]; then
+    case "$URL" in
+        http://?*|https://?*) ;;
+        *) echo "Dung: sh deploy/setup.sh [http://IP-HOAC-TEN-MIEN[:CONG]]"; exit 1 ;;
+    esac
+    HOSTPORT="${URL#*://}"
+    HOST="${HOSTPORT%%:*}"
+    case "$HOSTPORT" in *:*) PORT="${HOSTPORT##*:}" ;; esac
+fi
 
-# 1. .env - mật khẩu PostgreSQL chỉ có hiệu lực ở lần tạo cơ sở dữ liệu đầu tiên, nên đã có thì phải giữ nguyên.
-PASS=""
-[ -f .env ] && PASS=$(sed -n 's/^POSTGRES_PASSWORD=//p' .env | head -n 1)
-[ -n "$PASS" ] || PASS=$(head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \n')
-(umask 077; printf 'POSTGRES_PASSWORD=%s\nPUBLIC_URL=%s\n' "$PASS" "$URL" > .env)
-echo "1. Da ghi .env (mat khau PostgreSQL nam trong file nay, khong dua len git)."
-
-# 2. Cấu hình Nginx cho đúng máy chủ này.
 mkdir -p server-data
-sed -e "s|server_name _;|server_name $HOST;|" -e "s|listen 80;|listen $PORT;|" \
-    -e "s|alias /www/wwwroot/Chanh/dist/web/;|alias $(pwd)/dist/web/;|" \
-    deploy/nginx-sstudio.conf > server-data/nginx-sstudio.conf
-echo "2. Da ghi server-data/nginx-sstudio.conf (server_name $HOST, cong $PORT, web: $(pwd)/dist/web)."
-
-# 3. Backend.
-echo "3. Chay PostgreSQL + backend bang Docker ..."
+echo "1. Chay PostgreSQL + backend bang Docker ..."
 docker compose up -d --build
 READY=""
 for i in $(seq 1 40); do
@@ -46,14 +35,26 @@ done
 [ -n "$READY" ] || { echo "Backend chua tra loi sau 2 phut. Xem: docker compose logs backend"; exit 1; }
 echo "   Backend da chay o 127.0.0.1:54321."
 
+# Docker tạo server-data bằng root; ghi file cấu hình Nginx ra đó, không được thì ghi vào thư mục tạm.
+OUT="server-data/nginx-sstudio.conf"
+sed -e "s|server_name _;|server_name $HOST;|" -e "s|listen 80;|listen $PORT;|" \
+    -e "s|alias /www/wwwroot/Chanh/dist/web/;|alias $(pwd)/dist/web/;|" \
+    deploy/nginx-sstudio.conf > "$OUT" 2>/dev/null || {
+        OUT="${TMPDIR:-/tmp}/nginx-sstudio.conf"
+        sed -e "s|server_name _;|server_name $HOST;|" -e "s|listen 80;|listen $PORT;|" \
+            -e "s|alias /www/wwwroot/Chanh/dist/web/;|alias $(pwd)/dist/web/;|" \
+            deploy/nginx-sstudio.conf > "$OUT"
+    }
+echo "2. Da ghi $OUT (server_name $HOST, cong $PORT, web: $(pwd)/dist/web)."
+
 cat <<EOF
 
 CON MOT BUOC (can quyen root): dua cau hinh Nginx vao va nap lai.
-  aaPanel / BT Panel:  cp server-data/nginx-sstudio.conf /www/server/panel/vhost/nginx/sstudio.conf
-  Nginx cai thuong:    cp server-data/nginx-sstudio.conf /etc/nginx/conf.d/sstudio.conf
+  aaPanel / BT Panel:  cp $OUT /www/server/panel/vhost/nginx/sstudio.conf
+  Nginx cai thuong:    cp $OUT /etc/nginx/conf.d/sstudio.conf
   roi:                 nginx -t && nginx -s reload
 
-Kiem tra:  curl -s $URL/app/respond-config.js      (phai thay "supabaseUrl": "")
-Mo trang:  $URL
+Kiem tra:  curl -s ${URL:-http://DIA-CHI-MAY-CHU}/app/respond-config.js      (phai thay "supabaseUrl": "")
+Mo trang:  ${URL:-http://DIA-CHI-MAY-CHU}
 Dua du lieu vao: xem muc 4 trong DEPLOY.md.
 EOF

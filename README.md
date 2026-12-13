@@ -43,8 +43,8 @@ là kênh phát hành; xem phụ lục cuối file.
 | `config/app-config.example.json` | File cấu hình mẫu, không chứa secret |
 | `dev/local-backend/` | Backend Python (PostgreSQL thật + lớp API giả lập Supabase): chạy thử trên máy, và chạy trên máy chủ riêng qua Docker |
 | `dev/local-backend/export_data.py` | Xuất toàn bộ dữ liệu trên máy ra một file .zip để đưa lên máy chủ |
-| `docker-compose.yml`, `dev/local-backend/Dockerfile`, `.env.example` | Chạy backend + PostgreSQL trên máy chủ riêng |
-| `deploy/setup.sh` | **Tạo cấu hình production trên máy chủ** (`.env` + cấu hình Nginx) rồi chạy Docker |
+| `docker-compose.yml`, `dev/local-backend/Dockerfile` | Chạy backend + PostgreSQL trên máy chủ riêng (không cần file `.env`) |
+| `deploy/setup.sh` | **Một lệnh chạy trên máy chủ**: chạy Docker rồi ghi cấu hình Nginx đã điền sẵn |
 | `deploy/nginx-sstudio.conf`, `deploy/restore.sh` | Cấu hình Nginx mẫu; kịch bản nạp file sao lưu trên máy chủ |
 | `DEPLOY.md` | **Hướng dẫn đưa lên máy chủ riêng** |
 | `tools/gen_icons.py` | Sinh `qml/components/Icons.qml` từ bộ icon Lucide |
