@@ -1,0 +1,218 @@
+<!doctype html>
+<!-- Trang phản hồi lời mời cộng tác: CTV mở từ liên kết trong thư mời, không cần đăng nhập và không tải ứng dụng.
+     Liên kết có dạng respond.html?t=<mã của lời mời>&a=accept|decline. Mở liên kết chỉ HIỆN lời mời; phản hồi chỉ được
+     ghi khi người dùng bấm nút xác nhận (để các chương trình quét liên kết trong thư không tự trả lời thay CTV).
+     build-web.ps1 chép file này vào dist\web và tạo respond-config.js (địa chỉ máy chủ + anon key, giống ứng dụng). -->
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8fd">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <title>Studio - Phản hồi lời mời</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; background: #f5f8fd; }
+      body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #101c3d; padding: 24px 14px; }
+      .card {
+        max-width: 520px; margin: 0 auto; background: #fff; border: 1px solid #d8e0ee; border-radius: 16px; padding: 26px;
+      }
+      .brand { font-size: 12px; letter-spacing: 1px; color: #4b5874; font-weight: 600; }
+      h1 { font-size: 23px; line-height: 1.3; margin: 10px 0 14px; }
+      p { font-size: 15px; line-height: 1.6; margin: 0 0 14px; }
+      dl { margin: 0 0 20px; border-bottom: 1px solid #e6ebf4; }
+      dl div { display: flex; gap: 12px; padding: 9px 0; border-top: 1px solid #e6ebf4; font-size: 15px; line-height: 1.45; }
+      dt { flex: 0 0 108px; color: #4b5874; }
+      dd { margin: 0; flex: 1; overflow-wrap: anywhere; }
+      .choices { display: flex; gap: 10px; flex-wrap: wrap; }
+      button {
+        font: inherit; font-size: 16px; font-weight: 600; border-radius: 11px; padding: 13px 20px; cursor: pointer;
+        border: 1px solid transparent; flex: 1 1 180px; min-height: 50px;
+      }
+      button:disabled { opacity: .55; cursor: default; }
+      .accept { background: #1f9d62; color: #fff; }
+      .decline { background: #fff; color: #c93a3a; border-color: #e3b4b4; }
+      .decline.solid { background: #c93a3a; color: #fff; border-color: #c93a3a; }
+      .link { background: none; border: none; color: #2f5fe8; font-size: 14px; font-weight: 500; flex: 1 1 100%; min-height: 0; padding: 10px; }
+      label { display: block; font-size: 14px; color: #4b5874; margin: 0 0 6px; }
+      textarea {
+        width: 100%; min-height: 84px; font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid #c8d2e3;
+        border-radius: 10px; margin: 0 0 14px; resize: vertical; color: inherit;
+      }
+      textarea:focus, button:focus-visible { outline: 2px solid #2f5fe8; outline-offset: 2px; }
+      .result { border-radius: 12px; padding: 14px 16px; font-size: 15px; line-height: 1.55; margin: 0 0 4px; }
+      .result.ok { background: #e8f6ef; color: #12603b; }
+      .result.no { background: #fbeceb; color: #8f2a2a; }
+      .result.info { background: #eef2fa; color: #33405f; }
+      .error { color: #c93a3a; font-size: 14px; margin: 12px 0 0; }
+      .hint { font-size: 13px; color: #4b5874; margin: 16px 0 0; }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="brand">STUDIO · LỜI MỜI CỘNG TÁC</div>
+      <h1 id="title">Đang tải lời mời...</h1>
+      <p id="greeting" hidden></p>
+      <dl id="details" hidden>
+        <div><dt>Vị trí</dt><dd id="position"></dd></div>
+        <div><dt>Thời gian</dt><dd id="time"></dd></div>
+        <div><dt>Địa điểm</dt><dd id="venue"></dd></div>
+        <div><dt>Hạn phản hồi</dt><dd id="deadline"></dd></div>
+      </dl>
+
+      <div id="result" class="result" hidden></div>
+
+      <!-- Chưa chọn: hai nút. Đã chọn (từ thư hoặc vừa bấm): một nút xác nhận + đường quay lại lựa chọn kia. -->
+      <div id="choose" class="choices" hidden>
+        <button class="accept" type="button" data-pick="accept">Đồng ý tham gia</button>
+        <button class="decline" type="button" data-pick="decline">Từ chối</button>
+      </div>
+      <div id="confirmAccept" hidden>
+        <div class="choices">
+          <button id="sendAccept" class="accept" type="button">Xác nhận đồng ý tham gia</button>
+          <button class="link" type="button" data-pick="decline">Tôi muốn từ chối</button>
+        </div>
+      </div>
+      <div id="confirmDecline" hidden>
+        <label for="reason">Lý do từ chối (không bắt buộc)</label>
+        <textarea id="reason" maxlength="300" placeholder="Ví dụ: trùng lịch, bận việc riêng..."></textarea>
+        <div class="choices">
+          <button id="sendDecline" class="decline solid" type="button">Xác nhận từ chối</button>
+          <button class="link" type="button" data-pick="accept">Tôi muốn đồng ý tham gia</button>
+        </div>
+      </div>
+      <p id="error" class="error" hidden></p>
+      <p id="hint" class="hint" hidden></p>
+      <noscript><p>Trình duyệt đang tắt JavaScript. Hãy bật JavaScript để phản hồi lời mời.</p></noscript>
+    </main>
+
+    <script src="respond-config.js"></script>
+    <script>
+      const $ = id => document.getElementById(id);
+      const params = new URLSearchParams(location.search);
+      const token = params.get('t') || '';
+      const config = window.SSTUDIO_CONFIG || {};
+
+      function show(id, visible) { $(id).hidden = !visible; }
+      function setResult(kind, message) {
+        $('result').className = 'result ' + kind;
+        $('result').textContent = message;
+        show('result', true);
+      }
+      function setError(message) { $('error').textContent = message; show('error', message !== ''); }
+
+      // mode: '' = chưa chọn, 'accept' / 'decline' = đang chờ xác nhận, 'done' = không còn gì để bấm
+      function setMode(mode) {
+        show('choose', mode === '');
+        show('confirmAccept', mode === 'accept');
+        show('confirmDecline', mode === 'decline');
+        setError('');
+      }
+
+      async function rpc(name, body) {
+        const response = await fetch(config.supabaseUrl + '/rest/v1/rpc/' + name, {
+          method: 'POST',
+          headers: {
+            'apikey': config.supabaseAnonKey,
+            'Authorization': 'Bearer ' + config.supabaseAnonKey,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(body),
+        });
+        const text = await response.text();
+        const data = text ? JSON.parse(text) : null;
+        if (!response.ok)
+          throw new Error((data && data.message) || 'Máy chủ trả về lỗi ' + response.status + '.');
+        return data;
+      }
+
+      function render(invitation) {
+        if (!invitation) {
+          $('title').textContent = 'Lời mời không còn hiệu lực';
+          setResult('info', 'Liên kết không đúng, hoặc lời mời đã được quản lý thu hồi. Nếu cần, hãy liên hệ quản lý.');
+          setMode('done');
+          return false;
+        }
+        $('title').textContent = invitation.event_name;
+        $('greeting').textContent = 'Chào ' + invitation.ctv_name + ', bạn được mời cộng tác tại giải này.';
+        $('position').textContent = invitation.position;
+        $('time').textContent = invitation.time_text;
+        $('venue').textContent = invitation.venue || '(chưa có)';
+        $('deadline').textContent = invitation.deadline_text;
+        show('greeting', true);
+        show('details', true);
+        show('hint', false);
+
+        if (invitation.state === 'open') {
+          show('result', false);
+          $('hint').textContent = 'Phản hồi chỉ được ghi nhận sau khi bạn bấm nút xác nhận.';
+          show('hint', true);
+          return true;
+        }
+        setMode('done');
+        if (invitation.state === 'cancelled') {
+          setResult('info', 'Giải đấu này đã bị hủy nên lời mời không còn hiệu lực.');
+        } else if (invitation.state === 'answered') {
+          if (invitation.status === 'accepted') {
+            setResult('ok', 'Đã ghi nhận: bạn ĐỒNG Ý tham gia. Quản lý đã nhận được phản hồi của bạn.');
+          } else {
+            setResult('no', 'Đã ghi nhận: bạn TỪ CHỐI lời mời này.'
+                      + (invitation.decline_reason ? ' Lý do: ' + invitation.decline_reason + '.' : '')
+                      + ' Quản lý đã nhận được phản hồi của bạn.');
+          }
+          $('hint').textContent = 'Muốn đổi phản hồi, hãy liên hệ quản lý.';
+          show('hint', true);
+        } else if (invitation.state === 'expired') {
+          setResult('info', 'Đã quá hạn phản hồi (' + invitation.deadline_text + '). Nếu vẫn muốn tham gia, hãy liên hệ quản lý.');
+        } else {
+          setResult('info', 'Hồ sơ cộng tác viên của bạn đang ngưng hoạt động nên chưa phản hồi được. Hãy liên hệ quản lý.');
+        }
+        return false;
+      }
+
+      async function respond(answer) {
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(button => button.disabled = true);
+        setError('');
+        try {
+          render(await rpc('respond_by_token', { mail_token: token, answer: answer, reason: answer === 'declined' ? $('reason').value : null }));
+        } catch (error) {
+          setError(error instanceof TypeError ? 'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.' : error.message + '.');
+          // Lời mời có thể vừa đổi trạng thái (đã phản hồi ở nơi khác, quá hạn...): tải lại để hiện đúng trạng thái đó.
+          try { render(await rpc('invitation_by_token', { mail_token: token })); } catch (ignored) {}
+        } finally {
+          buttons.forEach(button => button.disabled = false);
+        }
+      }
+
+      async function start() {
+        document.querySelectorAll('[data-pick]').forEach(button =>
+          button.addEventListener('click', () => setMode(button.dataset.pick)));
+        $('sendAccept').addEventListener('click', () => respond('accepted'));
+        $('sendDecline').addEventListener('click', () => respond('declined'));
+
+        if (!config.supabaseUrl || !config.supabaseAnonKey) {
+          $('title').textContent = 'Trang chưa được cấu hình';
+          setResult('info', 'Thiếu file respond-config.js. Hãy báo cho quản lý.');
+          return;
+        }
+        if (!/^[0-9a-f-]{36}$/i.test(token)) {
+          render(null);
+          return;
+        }
+        try {
+          if (render(await rpc('invitation_by_token', { mail_token: token }))) {
+            const picked = params.get('a');
+            setMode(picked === 'accept' || picked === 'decline' ? picked : '');
+          }
+        } catch (error) {
+          $('title').textContent = 'Không tải được lời mời';
+          setResult('info', error instanceof TypeError ? 'Không kết nối được máy chủ. Kiểm tra mạng rồi tải lại trang.' : error.message + '.');
+        }
+      }
+      start();
+    </script>
+  </body>
+</html>

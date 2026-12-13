@@ -1,0 +1,13 @@
+2026-12-06 15:16:04,511 - aqt.helper - DEBUG - helper 30048 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/wasm/qt6_683/qt6_683_wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:07,095 - aqt.helper - DEBUG - helper 30048 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/wasm/qt6_683/qt6_683_wasm_multithread/Updates.xml.sha256
+2026-12-06 15:16:09,921 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/wasm/qt6_683/qt6_683_wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:12,333 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtpdf/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:13,542 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtpdf/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:14,753 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtpdf/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:15,981 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtpdf/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:17,184 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtpdf/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:18,408 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtwebengine/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:19,613 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtwebengine/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:20,825 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtwebengine/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:22,034 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtwebengine/683/wasm_singlethread/Updates.xml.sha256
+2026-12-06 15:16:23,239 - aqt.helper - DEBUG - helper 32724 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/all_os/extensions/qtwebengine/683/wasm_singlethread/Updates.xml.sha256

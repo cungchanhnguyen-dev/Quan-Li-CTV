@@ -1,0 +1,20 @@
+# Thư mục build
+/build*/
+/dist/
+
+# Cấu hình thật (URL + anon key của từng môi trường) - không commit
+/config/app-config.json
+
+# Dữ liệu của backend thử nghiệm cục bộ
+/dev/local-backend/.data/
+/dev/local-backend/.venv/
+__pycache__/
+
+# Dữ liệu cá nhân của CTV (file Excel nguồn, file mật khẩu tạm do tools/import_ctv_excel.py ghi ra) - không commit
+*.xlsx
+*mật khẩu tạm*.csv
+
+# IDE
+/.vscode/
+/.idea/
+*.user

@@ -1,0 +1,4 @@
+# Backend thử nghiệm cục bộ - cần Python 3.10 đến 3.13 (64-bit)
+pixeltable-pgserver
+psycopg[binary]
+aiohttp
